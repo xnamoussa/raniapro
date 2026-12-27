@@ -1,0 +1,2401 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papillonia by Rayna | Linge de lit raffiné &amp; Charms en céramique</title>
+  <meta name="description" content="Découvrez les parures de lit raffinées et les charms en céramique artisanale Papillonia by Rayna. Livraison partout en Tunisie et paiement à la livraison." />
+  <meta name="theme-color" content="#080707" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Papillonia by Rayna | Linge de lit &amp; Charms en céramique" />
+  <meta property="og:description" content="Une touche d’élégance dans votre quotidien, avec livraison partout en Tunisie." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_TN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- SDK EmailJS officiel pour l'envoi réel d'e-mails OTP et confirmations -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Google Fonts : Playfair Display, Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#080707', // Noir profond (Fond principal)
+              900: '#17100D', // Noir satin (Cartes, header, panier, modales)
+              800: '#221712', // Noir satin relevé au survol
+            },
+            bronze: {
+              500: '#81502F', // Bronze (Bordures, accents secondaires)
+              600: '#693F23',
+            },
+            gold: {
+              400: '#D9A66F', // Or champagne (Titres, logo, icônes, accents lumineux)
+              500: '#B87943', // Or chaud (Boutons principaux, badges, états actifs)
+              600: '#D9A66F', // Survol Or champagne
+              700: '#81502F',
+            },
+            ivory: {
+              100: '#F2DEC4', // Ivoire nacré (Textes principaux)
+              200: '#DFC5A4', // Ivoire adouci (Textes secondaires)
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            garamond: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 12px 35px -10px rgba(0, 0, 0, 0.75)',
+            'gold': '0 8px 24px -4px rgba(184, 121, 67, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #080707;
+      color: #F2DEC4;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.04);
+    }
+    .univers-card:hover .univers-img {
+      transform: scale(1.05);
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080707;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #81502F;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D9A66F;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-4px) rotate(2deg); }
+    }
+    .butterfly-float {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased bg-obsidian-950 text-ivory-100 selection:bg-gold-500/30 selection:text-ivory-100 overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. BARRE D'ANNONCE SUPÉRIEURE                                         -->
+  <!-- ===================================================================== -->
+  <div class="bg-obsidian-900 border-b border-bronze-500/50 text-ivory-100 text-xs sm:text-[13px] py-2 px-4 relative overflow-hidden">
+    <span class="hidden sm:inline-block absolute left-6 top-1/2 -translate-y-1/2 text-gold-400 text-xs">✦</span>
+    <span class="hidden sm:inline-block absolute right-6 top-1/2 -translate-y-1/2 text-gold-400 text-xs">✦</span>
+
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center font-medium">
+      <span class="inline-flex items-center gap-1.5">
+        <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+        </svg>
+        Livraison partout en Tunisie · 7 DT
+      </span>
+      <span class="text-bronze-500">|</span>
+      <span class="inline-flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+        </svg>
+        Une touche d'élégance dans votre quotidien
+      </span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. EN-TÊTE PRINCIPAL (LOGO, MENU, RECHERCHE, ADMIN, PANIER)           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian-900/95 backdrop-blur-md border-b border-bronze-500/40 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 sm:h-24">
+
+        <!-- Bouton menu mobile -->
+        <button id="mobile-menu-btn" aria-label="Menu" class="lg:hidden p-2.5 rounded-full text-ivory-100 hover:bg-obsidian-800 hover:text-gold-400 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+
+        <!-- Logo officiel SVG Papillonia by Rayna -->
+        <a href="#accueil" onclick="resetCatalogFilter()" class="flex items-center group focus:outline-none">
+          <div class="relative flex flex-col items-center">
+            <svg class="w-40 sm:w-48 h-auto" viewBox="0 0 230 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M38 78C22 69 14 54 19 39C25 20 55 10 92 12C102 12.5 111 14 119 16.5" stroke="#D9A66F" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M168 35C178 46 180 61 171 73C161 86 135 92 103 90C88 89 75 86 64 82" stroke="#D9A66F" stroke-width="1.2" stroke-linecap="round"/>
+              <g class="butterfly-float" transform="translate(128, 3) rotate(12)">
+                <path d="M22 20C16 10 4 4 2 12C0 19 10 24 20 22Z" fill="#D9A66F" stroke="#81502F" stroke-width="1"/>
+                <path d="M22 20C28 8 42 2 45 11C47 18 36 24 24 22Z" fill="#B87943" stroke="#81502F" stroke-width="1"/>
+                <path d="M21 22C14 23 6 30 10 35C14 39 20 31 22 24Z" fill="#F2DEC4" stroke="#81502F" stroke-width="0.9"/>
+                <path d="M23 22C30 23 39 29 35 35C31 39 24 31 22 24Z" fill="#D9A66F" stroke="#81502F" stroke-width="0.9"/>
+                <path d="M22 16V28" stroke="#F2DEC4" stroke-width="1.3" stroke-linecap="round"/>
+              </g>
+              <text x="98" y="54" text-anchor="middle" fill="#F2DEC4" font-family="'Playfair Display', Georgia, serif" font-size="27" font-weight="500" letter-spacing="-0.3">Papillonia</text>
+              <text x="102" y="73" text-anchor="middle" fill="#D9A66F" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="18" font-weight="600">by Rayna</text>
+              <path d="M102 80L103.5 83.5L107 85L103.5 86.5L102 90L100.5 86.5L97 85L100.5 83.5L102 80Z" fill="#D9A66F"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Menu de navigation Desktop -->
+        <nav class="hidden lg:flex items-center space-x-8 text-[15px] font-medium text-ivory-100">
+          <a href="#accueil" onclick="resetCatalogFilter()" class="nav-link relative py-1 text-gold-400 border-b-2 border-gold-500 transition">Accueil</a>
+
+          <div class="relative group">
+            <button onclick="filterByCategory('parures')" class="inline-flex items-center gap-1 py-1 hover:text-gold-400 transition">
+              <span>Parures de lit</span>
+              <svg class="w-3.5 h-3.5 text-gold-400 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="absolute left-0 top-full pt-3 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div class="bg-obsidian-900 rounded-2xl shadow-soft border border-bronze-500/60 p-2 text-sm">
+                <button onclick="filterByCategory('parures')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Toutes les parures</button>
+                <button onclick="filterBySubcategory('brodee')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Collection Papillon Brodé</button>
+                <button onclick="filterBySubcategory('satin')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Satin de Coton &amp; Rose Poudré</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <button onclick="filterByCategory('charms')" class="inline-flex items-center gap-1 py-1 hover:text-gold-400 transition">
+              <span>Charms en céramique</span>
+              <svg class="w-3.5 h-3.5 text-gold-400 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="absolute left-0 top-full pt-3 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div class="bg-obsidian-900 rounded-2xl shadow-soft border border-bronze-500/60 p-2 text-sm">
+                <button onclick="filterByCategory('charms')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Tous les charms</button>
+                <button onclick="filterBySubcategory('papillon')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Charms Papillons Dorés</button>
+                <button onclick="filterBySubcategory('floral')" class="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 transition">Fleurs &amp; Cœurs Émaillés</button>
+              </div>
+            </div>
+          </div>
+
+          <a href="#a-propos" class="py-1 hover:text-gold-400 transition">À propos</a>
+          <a href="#contact" class="py-1 hover:text-gold-400 transition">Contact</a>
+
+          <button id="nav-tracking-btn" onclick="openTrackingModal()" class="hidden inline-flex items-center gap-1.5 py-1 text-gold-400 hover:text-ivory-100 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+            <span>Suivi commande</span>
+          </button>
+        </nav>
+
+        <!-- Icônes d'actions à droite -->
+        <div class="flex items-center gap-2 sm:gap-3 pl-2 sm:pl-6 lg:border-l lg:border-bronze-500/40">
+          <button onclick="toggleSearchBar()" aria-label="Rechercher" class="p-2.5 rounded-full text-ivory-100 hover:bg-obsidian-800 hover:text-gold-400 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+            </svg>
+          </button>
+
+          <button onclick="toggleWishlistFilter()" id="wishlist-header-btn" aria-label="Mes favoris" title="Mes coups de cœur" class="hidden sm:inline-flex relative p-2.5 rounded-full text-ivory-100 hover:bg-obsidian-800 hover:text-gold-400 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+            </svg>
+            <span id="wishlist-badge" class="hidden absolute top-1 right-1 bg-gold-500 text-obsidian-950 text-[10px] font-bold w-4 h-4 rounded-full items-center justify-center">0</span>
+          </button>
+
+          <button onclick="openAdminDashboard()" aria-label="Espace Admin" id="header-account-btn" class="hidden inline-flex items-center gap-1.5 px-2.5 py-2 rounded-full text-ivory-100 hover:bg-obsidian-800 hover:text-gold-400 transition border border-transparent hover:border-bronze-500/50">
+            <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" />
+            </svg>
+            <span id="header-user-label" class="hidden md:inline text-xs font-medium text-ivory-100 max-w-[110px] truncate">Espace Admin</span>
+          </button>
+
+          <button onclick="openCartDrawer()" aria-label="Panier" class="relative p-2.5 rounded-full text-ivory-100 hover:bg-obsidian-800 hover:text-gold-400 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
+            </svg>
+            <span id="cart-count-badge" class="absolute top-1 right-1 bg-gold-500 text-obsidian-950 text-[10px] font-bold min-w-[18px] h-[18px] px-1 rounded-full flex items-center justify-center shadow-sm">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Barre de recherche dépliable -->
+      <div id="search-bar-container" class="hidden pb-4 transition-all">
+        <div class="relative max-w-2xl mx-auto">
+          <input
+            type="text"
+            id="search-input"
+            oninput="handleSearch(this.value)"
+            placeholder="Rechercher une parure papillon, un charm doré, rose poudré..."
+            class="w-full bg-obsidian-950 border border-bronze-500/70 rounded-full py-2.5 pl-11 pr-24 text-sm text-ivory-100 placeholder-ivory-200/45 focus:outline-none focus:ring-2 focus:ring-gold-400/50"
+          />
+          <svg class="w-4 h-4 text-gold-400 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+          </svg>
+          <button onclick="clearSearch()" class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-medium text-gold-400 hover:text-ivory-100 px-2 py-1">Effacer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-900 border-t border-bronze-500/40 px-6 py-5 space-y-4">
+      <a href="#accueil" onclick="closeMobileMenu(); resetCatalogFilter()" class="block font-medium text-gold-400 py-1.5 border-b border-bronze-500/30">Accueil</a>
+      <button onclick="closeMobileMenu(); filterByCategory('parures')" class="block w-full text-left font-medium text-ivory-100 hover:text-gold-400 py-1.5 border-b border-bronze-500/30">Parures de lit</button>
+      <button onclick="closeMobileMenu(); filterByCategory('charms')" class="block w-full text-left font-medium text-ivory-100 hover:text-gold-400 py-1.5 border-b border-bronze-500/30">Charms en céramique</button>
+      <button id="mobile-tracking-btn" onclick="closeMobileMenu(); openTrackingModal()" class="hidden w-full text-left font-medium text-gold-400 py-1.5 border-b border-bronze-500/30">Suivre ma commande</button>
+      <button id="mobile-admin-btn" onclick="closeMobileMenu(); openAdminDashboard()" class="hidden block w-full text-left font-medium text-ivory-100 hover:text-gold-400 py-1.5 border-b border-bronze-500/30">Espace Admin</button>
+      <a href="#a-propos" onclick="closeMobileMenu()" class="block font-medium text-ivory-100 hover:text-gold-400 py-1.5 border-b border-bronze-500/30">À propos</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block font-medium text-ivory-100 hover:text-gold-400 py-1.5">Contact</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- VUE ESPACE ADMINISTRATEUR DÉDIÉE (MASQUÉE PAR DÉFAUT)                 -->
+  <!-- ===================================================================== -->
+  <section id="admin-dashboard-view" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div class="bg-obsidian-900 border border-bronze-500/70 rounded-3xl p-6 sm:p-8 mb-8 shadow-soft flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-gold-400 font-semibold mb-1">
+          <span>✦ Espace Administration</span>
+          <span class="text-bronze-500">•</span>
+          <span>emna.awini.work@gmail.com</span>
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl text-ivory-100">Gestion Boutique &amp; Stocks</h1>
+        <p class="text-xs sm:text-sm text-ivory-200/80 mt-1">Ajoutez vos créations, gérez les couleurs disponibles, importez vos photos et suivez les commandes clients.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button onclick="closeAdminDashboard()" class="px-5 py-2.5 rounded-full bg-obsidian-950 hover:bg-obsidian-800 text-ivory-100 border border-bronze-500/70 text-xs sm:text-sm font-medium transition">
+          &lsaquo; Retour à la boutique
+        </button>
+        <button onclick="logoutUser()" class="px-5 py-2.5 rounded-full bg-bronze-500/30 hover:bg-bronze-500 text-ivory-100 text-xs sm:text-sm font-medium border border-bronze-500 transition">
+          Déconnexion
+        </button>
+      </div>
+    </div>
+
+    <!-- KPIs -->
+    <div id="admin-kpis" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-8"></div>
+
+    <!-- Onglets Admin -->
+    <div class="flex flex-wrap items-center gap-3 mb-6 border-b border-bronze-500/40 pb-4">
+      <button onclick="switchAdminTab('products')" id="admin-tab-btn-products" class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gold-500 text-obsidian-950 shadow-sm transition">
+        Produits &amp; Gestion de Stock
+      </button>
+      <button onclick="switchAdminTab('orders')" id="admin-tab-btn-orders" class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 transition">
+        Suivi des Commandes Clients (<span id="admin-orders-badge">0</span>)
+      </button>
+      <button onclick="switchAdminTab('email')" id="admin-tab-btn-email" class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 transition">
+        Configuration Email Réel ✉
+      </button>
+    </div>
+
+    <!-- ONGLET 1 : PRODUITS & STOCK -->
+    <div id="admin-tab-products" class="space-y-8">
+      <div class="bg-obsidian-900 border border-bronze-500/60 rounded-3xl p-6 sm:p-8 shadow-soft">
+        <div class="flex items-center justify-between mb-6">
+          <h2 id="admin-form-title" class="font-serif text-2xl text-gold-400">Ajouter un nouveau produit</h2>
+          <button type="button" id="admin-cancel-edit-btn" onclick="resetAdminProductForm()" class="hidden text-xs text-ivory-200 hover:text-gold-400 underline">Annuler la modification</button>
+        </div>
+
+        <form onsubmit="saveAdminProduct(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-6 text-sm">
+          <input type="hidden" id="admin-prod-id" value="" />
+
+          <div class="lg:col-span-4 space-y-3">
+            <label class="block text-xs font-medium text-ivory-200">Photo du produit (PC ou Téléphone) *</label>
+            <div onclick="document.getElementById('admin-prod-file').click()" class="relative aspect-square rounded-2xl bg-obsidian-950 border-2 border-dashed border-bronze-500/70 hover:border-gold-400 cursor-pointer overflow-hidden flex flex-col items-center justify-center p-4 text-center transition group">
+              <img id="admin-prod-preview" src="" alt="Aperçu produit" class="hidden absolute inset-0 w-full h-full object-cover" />
+              <div id="admin-prod-placeholder" class="space-y-2">
+                <div class="w-12 h-12 mx-auto rounded-full bg-obsidian-900 border border-bronze-500/60 flex items-center justify-center text-gold-400 group-hover:scale-105 transition">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5m-13.5-9L12 3m0 0 4.5 4.5M12 3v13.5" />
+                  </svg>
+                </div>
+                <p class="text-xs font-medium text-ivory-100">Importer depuis votre appareil</p>
+                <p class="text-[11px] text-ivory-200/60">Galerie téléphone, appareil photo ou PC (JPG, PNG, WEBP)</p>
+              </div>
+            </div>
+            <input type="file" id="admin-prod-file" accept="image/*" onchange="handleAdminImageUpload(event)" class="hidden" />
+            <div class="flex gap-2">
+              <button type="button" onclick="document.getElementById('admin-prod-file').click()" class="flex-1 bg-obsidian-950 hover:bg-obsidian-800 border border-bronze-500/60 text-gold-400 text-xs font-medium py-2 px-3 rounded-xl transition">
+                Choisir une photo
+              </button>
+              <input type="url" id="admin-prod-url" oninput="handleAdminUrlPreview(this.value)" placeholder="Ou coller une URL image..." class="flex-1 bg-obsidian-950 border border-bronze-500/60 text-ivory-100 placeholder-ivory-200/40 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-ivory-200 mb-1">Nom du produit *</label>
+                <input type="text" id="admin-prod-name" required placeholder="Ex: Parure de lit Papillon Or" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-ivory-200 mb-1">Catégorie *</label>
+                <select id="admin-prod-category" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400">
+                  <option value="parures">Parures de lit</option>
+                  <option value="charms">Charms en céramique</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-ivory-200 mb-1">Prix (DT) *</label>
+                <input type="number" id="admin-prod-price" min="1" step="1" required placeholder="185" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-ivory-200 mb-1">Badge (optionnel)</label>
+                <input type="text" id="admin-prod-badge" placeholder="Ex: Nouveau, Best-seller" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+              </div>
+              <div class="flex items-end pb-1">
+                <label class="inline-flex items-center gap-2 cursor-pointer text-xs text-ivory-100">
+                  <input type="checkbox" id="admin-prod-featured" checked class="w-4 h-4 accent-gold-500 rounded" />
+                  <span>Afficher dans « Coups de cœur »</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-ivory-200 mb-1">Description *</label>
+              <textarea id="admin-prod-desc" rows="2" required placeholder="Matière, finitions brodées, dimensions..." class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2 focus:outline-none focus:border-gold-400"></textarea>
+            </div>
+
+            <div class="bg-obsidian-950 border border-bronze-500/60 rounded-2xl p-4 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h4 class="text-xs font-semibold text-gold-400 uppercase tracking-wider">Couleurs disponibles &amp; Stock par couleur *</h4>
+                  <p class="text-[11px] text-ivory-200/70">Le client choisira l'une de ces teintes lors de sa commande.</p>
+                </div>
+                <button type="button" onclick="addAdminColorRow()" class="inline-flex items-center gap-1 bg-obsidian-900 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-bronze-500 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
+                  <span>+ Ajouter une couleur</span>
+                </button>
+              </div>
+
+              <div id="admin-colors-container" class="space-y-2.5"></div>
+            </div>
+
+            <div class="flex justify-end pt-2">
+              <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-sm px-8 py-3 rounded-full shadow-gold transition">
+                Enregistrer le produit &amp; le stock
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="bg-obsidian-900 border border-bronze-500/60 rounded-3xl p-6 sm:p-8 shadow-soft overflow-hidden">
+        <div class="mb-6">
+          <h3 class="font-serif text-2xl text-ivory-100">Inventaire &amp; Stock par Couleur</h3>
+          <p class="text-xs text-ivory-200/75">Ajustez les quantités en temps réel ou modifiez vos fiches produits.</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-bronze-500/50 text-xs uppercase text-gold-400">
+                <th class="py-3 px-3">Produit</th>
+                <th class="py-3 px-3">Prix</th>
+                <th class="py-3 px-3">Couleurs &amp; Stock</th>
+                <th class="py-3 px-3">Stock Total</th>
+                <th class="py-3 px-3 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-inventory-tbody" class="divide-y divide-bronze-500/30"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ONGLET 2 : SUIVI DES COMMANDES CLIENTS -->
+    <div id="admin-tab-orders" class="hidden space-y-6">
+      <div class="bg-obsidian-900 border border-bronze-500/60 rounded-3xl p-6 sm:p-8 shadow-soft">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="font-serif text-2xl text-ivory-100">Commandes Clients &amp; Expéditions</h3>
+            <p class="text-xs text-ivory-200/75">Mettez à jour le statut de chaque commande : le client voit l'avancement en direct sur son suivi.</p>
+          </div>
+          <select id="admin-order-status-filter" onchange="renderAdminOrders()" class="bg-obsidian-950 border border-bronze-500/60 text-ivory-100 text-xs rounded-full px-4 py-2 focus:outline-none focus:border-gold-400">
+            <option value="all">Tous les statuts</option>
+            <option value="En attente">En attente</option>
+            <option value="Confirmée">Confirmée</option>
+            <option value="En préparation">En préparation</option>
+            <option value="En cours de livraison">En cours de livraison</option>
+            <option value="Livrée">Livrée</option>
+            <option value="Annulée">Annulée</option>
+          </select>
+        </div>
+
+        <div id="admin-orders-list" class="space-y-4"></div>
+      </div>
+    </div>
+
+    <!-- ONGLET 3 : CONFIGURATION EMAIL RÉEL (EMAILJS) -->
+    <div id="admin-tab-email" class="hidden space-y-6">
+      <div class="bg-obsidian-900 border border-bronze-500/60 rounded-3xl p-6 sm:p-8 shadow-soft">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Service d'envoi SMTP / EmailJS</span>
+            <h3 class="font-serif text-2xl text-ivory-100 mt-0.5">Configuration de l'envoi réel d'e-mails</h3>
+            <p class="text-xs text-ivory-200/75 mt-1">Permet d'envoyer de véritables e-mails de confirmation de commande dans la boîte mail des clients.</p>
+          </div>
+          <span id="emailjs-status-pill" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-obsidian-950 border border-bronze-500/60 text-gold-400">
+            Non configuré
+          </span>
+        </div>
+
+        <form onsubmit="saveEmailSettings(event)" class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Service ID *</label>
+            <input type="text" id="emailjs-service-id" required placeholder="Ex: service_papillonia" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Template ID *</label>
+            <input type="text" id="emailjs-template-id" required placeholder="Ex: template_commande" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Public Key *</label>
+            <input type="text" id="emailjs-public-key" required placeholder="Ex: user_xYz123AbC..." class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+
+          <div class="md:col-span-3 flex flex-wrap items-center justify-between gap-3 pt-2">
+            <div class="flex items-center gap-2 flex-1 min-w-[240px]">
+              <input type="email" id="emailjs-test-recipient" value="emna.awini.work@gmail.com" placeholder="E-mail de test..." class="flex-1 bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-full px-4 py-2 text-xs focus:outline-none focus:border-gold-400" />
+              <button type="button" onclick="testRealEmailSend()" class="bg-obsidian-950 hover:bg-obsidian-800 text-gold-400 border border-gold-400/70 text-xs font-semibold px-4 py-2 rounded-full transition shrink-0">
+                Tester l'envoi d'un vrai email
+              </button>
+            </div>
+            <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-xs sm:text-sm px-7 py-2.5 rounded-full shadow-gold transition">
+              Sauvegarder la configuration Email
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CONTENU PRINCIPAL DE LA BOUTIQUE (VITRINE)                            -->
+  <!-- ===================================================================== -->
+  <main id="storefront-main">
+
+    <!-- 3. CARROUSEL HERO PLEIN CADRE -->
+    <section id="accueil" class="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] overflow-hidden bg-obsidian-900 border-b border-bronze-500/40">
+      <div class="hero-slide opacity-100 absolute inset-0 transition-opacity duration-700">
+        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1800&q=85" onerror="this.src='https://placehold.co/1600x700/17100D/D9A66F?text=Papillonia+by+Rayna'" alt="Linge de lit raffiné Papillonia by Rayna" class="w-full h-full object-cover object-center opacity-55" />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/90 via-obsidian-950/60 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto h-full px-6 sm:px-10 lg:px-14 flex flex-col justify-center items-start">
+          <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold mb-3">
+            <span>✦ Nouvelle Collection</span>
+          </span>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-ivory-100 leading-tight max-w-xl">
+            L’élégance <br /><span class="italic text-gold-400">au quotidien</span>
+          </h1>
+          <p class="mt-3 text-sm sm:text-base text-ivory-200 max-w-md">
+            Linge de lit raffiné en satin de coton brodé &amp; charms en céramique émaillés à la main.
+          </p>
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <button onclick="filterByCategory('all')" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-gold transition inline-flex items-center gap-2">
+              <span>Découvrir la collection</span>
+              <span>&rsaquo;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide opacity-0 pointer-events-none absolute inset-0 transition-opacity duration-700">
+        <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1800&q=85" onerror="this.src='https://placehold.co/1600x700/17100D/D9A66F?text=Charms+en+Ceramique'" alt="Charms en céramique dorés" class="w-full h-full object-cover object-center opacity-55" />
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950/90 via-obsidian-950/60 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto h-full px-6 sm:px-10 lg:px-14 flex flex-col justify-center items-start">
+          <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold mb-3">
+            <span>✦ Créations Artisanales</span>
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-ivory-100 leading-tight max-w-xl">
+            Charms précieux <br /><span class="italic text-gold-400">en céramique</span>
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-ivory-200 max-w-md">
+            Façonnés et dorés à la main pour sublimer vos bijoux, sacs et instants précieux.
+          </p>
+          <div class="mt-7">
+            <button onclick="filterByCategory('charms')" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-gold transition inline-flex items-center gap-2">
+              <span>Explorer les charms</span>
+              <span>&rsaquo;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="prevSlide()" aria-label="Précédent" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-obsidian-900/85 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-bronze-500/70 flex items-center justify-center transition">
+        &lsaquo;
+      </button>
+      <button onclick="nextSlide()" aria-label="Suivant" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-obsidian-900/85 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-bronze-500/70 flex items-center justify-center transition">
+        &rsaquo;
+      </button>
+      <div class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5">
+        <button onclick="goToSlide(0)" aria-label="Diapositive 1" class="hero-dot w-3 h-3 rounded-full bg-gold-400 ring-2 ring-bronze-500 transition-all"></button>
+        <button onclick="goToSlide(1)" aria-label="Diapositive 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-ivory-100/40 hover:bg-gold-400 transition-all"></button>
+      </div>
+    </section>
+
+    <!-- 4. SECTION NOS UNIVERS -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-6">
+      <div class="flex flex-col items-center text-center mb-8">
+        <span class="text-gold-400 text-lg mb-1">🦋</span>
+        <div class="flex items-center gap-4 w-full max-w-lg">
+          <div class="h-px flex-1 bg-gradient-to-r from-transparent to-bronze-500"></div>
+          <h2 class="font-serif text-3xl sm:text-4xl text-ivory-100">Nos univers</h2>
+          <div class="h-px flex-1 bg-gradient-to-l from-transparent to-bronze-500"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <div onclick="filterByCategory('parures')" class="univers-card group relative h-64 sm:h-80 rounded-3xl overflow-hidden cursor-pointer border border-bronze-500/60 hover:border-gold-400 shadow-soft transition">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=85" onerror="this.src='https://placehold.co/800x500/17100D/D9A66F?text=Parures+de+lit'" alt="Parures de lit" class="univers-img w-full h-full object-cover transition-transform duration-700 opacity-75" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/35 to-transparent"></div>
+          <div class="absolute inset-0 flex flex-col items-center justify-end pb-8 text-center px-4">
+            <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100 mb-3">Parures de lit</h3>
+            <span class="bg-obsidian-900/90 group-hover:bg-gold-500 text-gold-400 group-hover:text-obsidian-950 border border-gold-400/70 text-xs sm:text-sm font-semibold px-6 py-2 rounded-full transition">
+              Explorer &rsaquo;
+            </span>
+          </div>
+        </div>
+
+        <div onclick="filterByCategory('charms')" class="univers-card group relative h-64 sm:h-80 rounded-3xl overflow-hidden cursor-pointer border border-bronze-500/60 hover:border-gold-400 shadow-soft transition">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=85" onerror="this.src='https://placehold.co/800x500/17100D/D9A66F?text=Charms+en+ceramique'" alt="Charms en céramique" class="univers-img w-full h-full object-cover transition-transform duration-700 opacity-75" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/35 to-transparent"></div>
+          <div class="absolute inset-0 flex flex-col items-center justify-end pb-8 text-center px-4">
+            <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100 mb-3">Charms en céramique</h3>
+            <span class="bg-obsidian-900/90 group-hover:bg-gold-500 text-gold-400 group-hover:text-obsidian-950 border border-gold-400/70 text-xs sm:text-sm font-semibold px-6 py-2 rounded-full transition">
+              Explorer &rsaquo;
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECTION CATALOGUE / NOS COUPS DE CŒUR -->
+    <section id="nos-coups-de-coeur" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <div class="flex flex-col items-center text-center mb-7">
+        <span class="text-gold-400 text-lg mb-1">🦋</span>
+        <div class="flex items-center gap-4 w-full max-w-xl">
+          <div class="h-px flex-1 bg-gradient-to-r from-transparent to-bronze-500"></div>
+          <h2 id="catalog-title" class="font-serif text-3xl sm:text-4xl text-ivory-100">Nos coups de cœur</h2>
+          <div class="h-px flex-1 bg-gradient-to-l from-transparent to-bronze-500"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mt-6">
+          <button onclick="filterByCategory('all', false)" data-filter="all" class="filter-pill active-pill px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gold-500 text-obsidian-950 shadow-sm transition">
+            Toutes les créations
+          </button>
+          <button onclick="filterByCategory('coups-de-coeur', false)" data-filter="coups-de-coeur" class="filter-pill px-5 py-2 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 hover:text-gold-400 transition">
+            Coups de cœur
+          </button>
+          <button onclick="filterByCategory('parures', false)" data-filter="parures" class="filter-pill px-5 py-2 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 hover:text-gold-400 transition">
+            Parures de lit
+          </button>
+          <button onclick="filterByCategory('charms', false)" data-filter="charms" class="filter-pill px-5 py-2 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 hover:text-gold-400 transition">
+            Charms en céramique
+          </button>
+        </div>
+      </div>
+
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
+
+      <div id="empty-catalog-msg" class="hidden text-center py-12 bg-obsidian-900/70 rounded-3xl border border-bronze-500/40 mt-4">
+        <p class="font-serif text-2xl text-ivory-100 mb-2">Aucune création trouvée</p>
+        <p class="text-xs text-ivory-200/75 mb-4">Essayez un autre filtre ou réinitialisez votre recherche.</p>
+        <button onclick="resetCatalogFilter()" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 text-xs font-semibold px-6 py-2.5 rounded-full transition">
+          Afficher tout le catalogue
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. BANNIÈRE NEWSLETTER -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="bg-obsidian-900 border border-bronze-500/60 rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6 shadow-soft">
+        <div class="flex items-center gap-4 text-center sm:text-left">
+          <span class="hidden sm:flex w-12 h-12 rounded-full bg-obsidian-950 border border-gold-400/50 items-center justify-center text-gold-400 text-xl shrink-0">🦋</span>
+          <div>
+            <h3 class="font-serif text-2xl text-ivory-100">Recevez nos nouveautés</h3>
+            <p class="text-xs sm:text-sm text-ivory-200/80 mt-0.5">Soyez la première à découvrir nos collections et offres exclusives.</p>
+            <p id="newsletter-feedback" class="hidden text-xs text-gold-400 font-medium mt-1.5"></p>
+          </div>
+        </div>
+        <form onsubmit="handleNewsletterSubmit(event)" class="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+          <input type="email" id="newsletter-email" required placeholder="Votre e-mail" class="w-full sm:w-72 bg-obsidian-950 border border-bronze-500/70 text-ivory-100 placeholder-ivory-200/45 rounded-full px-5 py-3 text-sm focus:outline-none focus:border-gold-400" />
+          <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-sm px-7 py-3 rounded-full shadow-gold transition shrink-0">
+            S'inscrire &rsaquo;
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="a-propos" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
+      <span class="text-gold-400 text-lg">🦋</span>
+      <h2 class="font-serif text-3xl sm:text-4xl text-ivory-100 mt-1 mb-3">L'univers Papillonia by Rayna</h2>
+      <p class="text-sm sm:text-base text-ivory-200/85 max-w-2xl mx-auto leading-relaxed">
+        Chaque parure de lit brodée et chaque charm en céramique est pensé pour apporter une touche de douceur, de lumière et d'élégance durable dans votre quotidien en Tunisie.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 7. PIED DE PAGE (FOOTER)                                              -->
+  <!-- ===================================================================== -->
+  <footer id="contact" class="mt-8 border-t border-bronze-500/50 bg-obsidian-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        <a href="#accueil" onclick="resetCatalogFilter()" class="flex flex-col items-center">
+          <svg class="w-36 h-auto" viewBox="0 0 230 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M38 78C22 69 14 54 19 39C25 20 55 10 92 12C102 12.5 111 14 119 16.5" stroke="#D9A66F" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M168 35C178 46 180 61 171 73C161 86 135 92 103 90C88 89 75 86 64 82" stroke="#D9A66F" stroke-width="1.2" stroke-linecap="round"/>
+            <g transform="translate(128, 3) rotate(12)">
+              <path d="M22 20C16 10 4 4 2 12C0 19 10 24 20 22Z" fill="#D9A66F" stroke="#81502F" stroke-width="1"/>
+              <path d="M22 20C28 8 42 2 45 11C47 18 36 24 24 22Z" fill="#B87943" stroke="#81502F" stroke-width="1"/>
+              <path d="M22 16V28" stroke="#F2DEC4" stroke-width="1.3" stroke-linecap="round"/>
+            </g>
+            <text x="98" y="54" text-anchor="middle" fill="#F2DEC4" font-family="'Playfair Display', Georgia, serif" font-size="27" font-weight="500">Papillonia</text>
+            <text x="102" y="73" text-anchor="middle" fill="#D9A66F" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="18" font-weight="600">by Rayna</text>
+          </svg>
+        </a>
+
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-ivory-100">
+          <button onclick="openInfoModal('À propos')" class="hover:text-gold-400 transition">À propos</button>
+          <span class="text-bronze-500">|</span>
+          <button onclick="openInfoModal('Livraison')" class="hover:text-gold-400 transition">Livraison</button>
+          <span class="text-bronze-500">|</span>
+          <button onclick="openInfoModal('Retours')" class="hover:text-gold-400 transition">Retours</button>
+          <span class="text-bronze-500">|</span>
+          <button onclick="openInfoModal('FAQ')" class="hover:text-gold-400 transition">FAQ</button>
+          <span class="text-bronze-500">|</span>
+          <button onclick="openInfoModal('Contact')" class="hover:text-gold-400 transition">Contact</button>
+        </div>
+
+        <div class="flex items-center gap-2.5 text-ivory-100">
+          <button onclick="openInfoModal('Contact')" aria-label="Instagram" class="w-9 h-9 rounded-full border border-bronze-500/70 hover:border-gold-400 hover:bg-obsidian-800 hover:text-gold-400 flex items-center justify-center transition text-xs font-semibold">IG</button>
+          <button onclick="openInfoModal('Contact')" aria-label="TikTok" class="w-9 h-9 rounded-full border border-bronze-500/70 hover:border-gold-400 hover:bg-obsidian-800 hover:text-gold-400 flex items-center justify-center transition text-xs font-semibold">TT</button>
+          <button onclick="openInfoModal('Contact')" aria-label="Facebook" class="w-9 h-9 rounded-full border border-bronze-500/70 hover:border-gold-400 hover:bg-obsidian-800 hover:text-gold-400 flex items-center justify-center transition text-xs font-semibold">FB</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-obsidian-950 border-t border-bronze-500/40 py-3.5 px-4">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-ivory-200/80">
+        <p>© 2026 Papillonia by Rayna. Tous droits réservés.</p>
+        <p class="inline-flex items-center gap-1">Une touche d'élégance, tout simplement <span class="text-gold-400">♡</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 8. TIROIR PANIER LATÉRAL (CART DRAWER)                                -->
+  <!-- ===================================================================== -->
+  <div id="cart-overlay" onclick="closeCartDrawer()" class="fixed inset-0 z-50 hidden bg-obsidian-950/75 backdrop-blur-xs transition-opacity"></div>
+
+  <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-obsidian-900 border-l border-bronze-500/60 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="px-6 py-5 border-b border-bronze-500/50 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <h3 class="font-serif text-2xl text-ivory-100">Votre panier</h3>
+        <span id="drawer-cart-count" class="bg-gold-500 text-obsidian-950 text-xs font-bold px-2.5 py-0.5 rounded-full">0</span>
+      </div>
+      <button onclick="closeCartDrawer()" aria-label="Fermer le panier" class="w-9 h-9 rounded-full bg-obsidian-950 hover:bg-obsidian-800 text-ivory-100 hover:text-gold-400 border border-bronze-500/50 flex items-center justify-center transition">✕</button>
+    </div>
+
+    <div class="px-6 py-3 bg-obsidian-950/80 border-b border-bronze-500/40 text-xs text-ivory-100">
+      <p id="free-shipping-text">Livraison partout en Tunisie : <strong class="text-gold-400">7 DT</strong></p>
+      <div class="hidden w-full h-1.5 bg-obsidian-900 rounded-full mt-2 overflow-hidden border border-bronze-500/30">
+        <div id="free-shipping-bar" class="h-full bg-gold-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="cart-items-container" class="flex-1 overflow-y-auto px-6 py-4 space-y-4"></div>
+
+    <div class="p-6 bg-obsidian-950/90 border-t border-bronze-500/50 space-y-4">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-ivory-200/80">
+          <span>Sous-total</span>
+          <span id="cart-subtotal" class="font-medium text-ivory-100">0 DT</span>
+        </div>
+        <div class="flex justify-between text-ivory-200/80">
+          <span>Livraison Tunisie</span>
+          <span id="cart-shipping" class="font-medium text-ivory-100">—</span>
+        </div>
+        <div class="flex justify-between text-base font-semibold text-ivory-100 pt-2 border-t border-bronze-500/40">
+          <span>Total</span>
+          <span id="cart-total" class="font-serif text-xl text-gold-400">0 DT</span>
+        </div>
+      </div>
+
+      <button id="checkout-btn" onclick="openCheckoutModal()" disabled class="w-full bg-gold-500 hover:bg-gold-400 disabled:bg-obsidian-800 disabled:text-ivory-200/40 disabled:cursor-not-allowed text-obsidian-950 font-semibold text-sm py-3.5 rounded-full shadow-gold transition">
+        Commander maintenant
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- 9. MODALE D'APERÇU RAPIDE PRODUIT                                      -->
+  <!-- ===================================================================== -->
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-bronze-500/70 relative grid grid-cols-1 md:grid-cols-2">
+      <button onclick="closeQuickView()" aria-label="Fermer" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-obsidian-950/90 hover:bg-gold-500 text-ivory-100 hover:text-obsidian-950 border border-bronze-500/60 flex items-center justify-center shadow transition">✕</button>
+      <div id="quickview-content" class="contents"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 10. MODALE DE COMMANDE DIRECTE TUNISIE                                -->
+  <!-- ===================================================================== -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-bronze-500/70 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeCheckoutModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-obsidian-950 hover:bg-gold-500 text-ivory-100 hover:text-obsidian-950 border border-bronze-500/50 flex items-center justify-center transition">✕</button>
+
+      <div class="text-center mb-5">
+        <span class="text-gold-400 text-sm">✦</span>
+        <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100">Finaliser votre commande</h3>
+        <p class="text-xs text-ivory-200/80 mt-1">Commande directe sans création de compte • Paiement à la livraison</p>
+      </div>
+
+      <form onsubmit="submitOrder(event)" class="space-y-3.5 text-sm">
+        <div>
+          <label class="block text-xs font-medium text-ivory-200 mb-1">Nom &amp; Prénom *</label>
+          <input type="text" id="checkout-name" required placeholder="Ex: Rayna Ben Ali" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 placeholder-ivory-200/40 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">E-mail (optionnel)</label>
+            <input type="email" id="checkout-email" placeholder="Ex: cliente@mail.tn" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 placeholder-ivory-200/40 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Téléphone (Tunisie) *</label>
+            <input type="tel" id="checkout-phone" required placeholder="Ex: 55 123 456" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 placeholder-ivory-200/40 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Gouvernorat *</label>
+            <select id="checkout-city" required class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400">
+              <option value="Tunis">Tunis</option>
+              <option value="Ariana">Ariana</option>
+              <option value="Ben Arous">Ben Arous</option>
+              <option value="La Manouba">La Manouba</option>
+              <option value="Sousse">Sousse</option>
+              <option value="Sfax">Sfax</option>
+              <option value="Nabeul">Nabeul</option>
+              <option value="Monastir">Monastir</option>
+              <option value="Bizerte">Bizerte</option>
+              <option value="Autre gouvernorat">Autre gouvernorat</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-ivory-200 mb-1">Adresse complète *</label>
+            <input type="text" id="checkout-address" required placeholder="Rue, résidence, ville..." class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 placeholder-ivory-200/40 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+          </div>
+        </div>
+
+        <div class="bg-obsidian-950 border border-bronze-500/50 rounded-2xl p-4 flex items-center justify-between">
+          <div><span class="font-medium text-ivory-100">Montant total à régler :</span><p class="text-xs text-ivory-200 mt-1">Livraison incluse : 7 DT</p></div>
+          <span id="checkout-summary-total" class="font-serif text-xl font-semibold text-gold-400">0 DT</span>
+        </div>
+
+        <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold py-3.5 rounded-full shadow-gold transition">
+          Confirmer ma commande
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 11. MODALE CONNEXION ESPACE ADMINISTRATEUR UNIQUEMENT                -->
+  <!-- ===================================================================== -->
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-bronze-500/70 relative">
+      <button onclick="closeAuthModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-obsidian-950 hover:bg-gold-500 text-ivory-100 hover:text-obsidian-950 border border-bronze-500/50 flex items-center justify-center transition">✕</button>
+
+      <div class="text-center mb-5">
+        <span class="text-gold-400 text-sm">✦</span>
+        <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100">Espace Administrateur</h3>
+        <p class="text-xs text-ivory-200/80 mt-1">Accès réservé à la gestion des produits, stocks et commandes</p>
+      </div>
+
+      <form id="login-form" onsubmit="handleAdminLogin(event)" class="space-y-3.5 text-sm">
+        <div>
+          <label class="block text-xs font-medium text-ivory-200 mb-1">Adresse e-mail administrateur *</label>
+          <input type="email" id="login-email" required placeholder="Votre adresse e-mail" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-ivory-200 mb-1">Mot de passe *</label>
+          <input type="password" id="login-password" required placeholder="Votre mot de passe" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+        </div>
+        <p id="login-error" class="hidden text-xs text-red-400 bg-red-950/40 border border-red-500/40 rounded-xl px-3 py-2"></p>
+        <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold py-3 rounded-full shadow-gold transition">
+          Accéder au tableau de bord
+        </button>
+      </form>
+      <button type="button" onclick="showForgotPassword()" class="mt-4 text-sm text-gold-400 hover:underline">Mot de passe oublié ?</button>
+      <form id="forgot-password-form" onsubmit="handlePasswordResetRequest(event)" class="hidden mt-4 space-y-3.5 text-sm">
+        <label for="recovery-email" class="block text-xs font-medium text-ivory-200">Adresse e-mail du compte</label>
+        <input type="email" id="recovery-email" required autocomplete="email" placeholder="Votre adresse e-mail" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5 focus:outline-none focus:border-gold-400" />
+        <p id="recovery-message" role="status" class="text-xs text-ivory-200"></p>
+        <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold py-3 rounded-full transition">Envoyer le lien de réinitialisation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 12. MODALE SUIVI DE COMMANDE CLIENT                                  -->
+  <!-- ===================================================================== -->
+  <div id="password-reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-bronze-500/70">
+      <h3 class="font-serif text-2xl text-ivory-100 text-center mb-4">Nouveau mot de passe</h3>
+      <form id="new-password-form" onsubmit="handleNewPassword(event)" class="hidden space-y-3.5 text-sm">
+        <label for="new-password" class="block text-xs font-medium text-ivory-200">Nouveau mot de passe</label>
+        <input type="password" id="new-password" required minlength="8" autocomplete="new-password" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5" />
+        <label for="confirm-new-password" class="block text-xs font-medium text-ivory-200">Confirmer le mot de passe</label>
+        <input type="password" id="confirm-new-password" required minlength="8" autocomplete="new-password" class="w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-xl px-4 py-2.5" />
+        <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold py-3 rounded-full">Enregistrer le mot de passe</button>
+      </form>
+      <p id="reset-message" role="status" class="mt-4 text-sm text-ivory-200"></p>
+      <button type="button" onclick="returnToAdminLogin()" class="mt-4 text-sm text-gold-400 hover:underline">Retour à la connexion</button>
+    </div>
+  </div>
+
+  <div id="tracking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-bronze-500/70 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeTrackingModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-obsidian-950 hover:bg-gold-500 text-ivory-100 hover:text-obsidian-950 border border-bronze-500/50 flex items-center justify-center transition">✕</button>
+
+      <div class="text-center mb-5">
+        <span class="text-gold-400 text-sm">✦</span>
+        <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100">Suivre ma commande</h3>
+        <p class="text-xs text-ivory-200/80 mt-1">Consultez l'état de préparation et de livraison de votre colis en Tunisie</p>
+      </div>
+
+      <form onsubmit="searchOrderTracking(event)" class="flex gap-2 mb-6">
+        <input type="text" id="tracking-search-input" placeholder="N° de commande (ex: PBY-1042) ou téléphone..." class="flex-1 bg-obsidian-950 border border-bronze-500/70 text-ivory-100 placeholder-ivory-200/45 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:border-gold-400" />
+        <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 font-semibold text-xs sm:text-sm px-6 py-2.5 rounded-full transition">Rechercher</button>
+      </form>
+
+      <div id="my-orders-list" class="mb-4"></div>
+      <div id="tracking-result-container"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 13. MODALE INFORMATIONS                                                -->
+  <!-- ===================================================================== -->
+  <div id="info-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-xs">
+    <div class="bg-obsidian-900 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-bronze-500/70 relative text-center">
+      <button onclick="closeInfoModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-obsidian-950 hover:bg-gold-500 text-ivory-100 hover:text-obsidian-950 border border-bronze-500/50 flex items-center justify-center transition">✕</button>
+      <div class="text-gold-400 text-lg mb-1">✦</div>
+      <h3 id="info-modal-title" class="font-serif text-2xl text-gold-400 mb-3">Information</h3>
+      <div id="info-modal-body" class="text-sm text-ivory-200 leading-relaxed space-y-2"></div>
+      <button onclick="closeInfoModal()" class="mt-6 bg-gold-500 hover:bg-gold-400 text-obsidian-950 text-sm font-semibold px-6 py-2.5 rounded-full transition">Fermer</button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 14. NOTIFICATION TOAST                                                -->
+  <!-- ===================================================================== -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-obsidian-900 text-ivory-100 px-5 py-3 rounded-full shadow-xl border border-gold-400/60 flex items-center gap-2.5 text-xs sm:text-sm">
+      <span class="text-gold-400">✦</span>
+      <span id="toast-message">Article ajouté au panier</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPT PRINCIPAL : FIRESTORE TEMPS RÉEL + EMAILJS + BOUTIQUE & ADMIN  -->
+  <!-- ===================================================================== -->
+  <script type="module">
+    import * as cloud from '/src/lib/papillonia-cloud.ts';
+    import { orderTotals, escapeHtml } from '/src/lib/storefront-rules.ts';
+
+    // -----------------------------------------------------------------------
+    // 2. CONSTANTES & DONNÉES PAR DÉFAUT
+    // -----------------------------------------------------------------------
+    const ADMIN_EMAIL = 'emna.awini.work@gmail.com';
+
+    // -----------------------------------------------------------------------
+    // 3. ÉTAT GLOBAL
+    // -----------------------------------------------------------------------
+    let products = [];
+    let orders = [];
+    let clientPlacedOrderIds = JSON.parse(localStorage.getItem('papillonia_client_orders_v3')) || [];
+    let emailSettings = JSON.parse(localStorage.getItem('papillonia_email_settings_v3')) || {
+      serviceId: '',
+      templateId: '',
+      publicKey: ''
+    };
+
+    let currentAdmin = null;
+    const adminView = document.getElementById('admin-dashboard-view');
+    adminView.remove();
+    localStorage.removeItem('papillonia_current_admin_v3');
+    localStorage.removeItem('papillonia_orders_v3');
+    localStorage.removeItem('papillonia_products_v3');
+    const receiptTokens = JSON.parse(localStorage.getItem('papillonia_receipt_tokens_v1') || '{}');
+    let cart = JSON.parse(localStorage.getItem('papillonia_cart_v3')) || [];
+    let selectedProductColors = {};
+    let wishlist = new Set(["3"]);
+    let currentFilter = 'all';
+    let currentSubcategory = null;
+    let searchQuery = '';
+    let showOnlyWishlist = false;
+    let currentSlide = 0;
+    let slideInterval;
+    let uploadedProductImageBase64 = '';
+
+    function saveLocalCache() {
+      localStorage.setItem('papillonia_client_orders_v3', JSON.stringify(clientPlacedOrderIds));
+      localStorage.setItem('papillonia_receipt_tokens_v1', JSON.stringify(receiptTokens));
+      localStorage.setItem('papillonia_email_settings_v3', JSON.stringify(emailSettings));
+      localStorage.setItem('papillonia_cart_v3', JSON.stringify(cart));
+    }
+
+    function compressImageDataUrl(dataUrl, maxDim = 900, quality = 0.8) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.onload = () => {
+          let { width, height } = img;
+          if (width > maxDim || height > maxDim) {
+            if (width > height) {
+              height = Math.round((height * maxDim) / width);
+              width = maxDim;
+            } else {
+              width = Math.round((width * maxDim) / height);
+              height = maxDim;
+            }
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+          resolve(canvas.toDataURL('image/jpeg', quality));
+        };
+        img.onerror = () => resolve(dataUrl);
+        img.src = dataUrl;
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. EMAILJS HELPER FUNCTIONS
+    // -----------------------------------------------------------------------
+    function isEmailJSConfigured() {
+      return Boolean(emailSettings.serviceId && emailSettings.templateId && emailSettings.publicKey);
+    }
+
+    function initEmailJSSDK() {
+      if (isEmailJSConfigured() && window.emailjs && typeof window.emailjs.init === 'function') {
+        try {
+          window.emailjs.init({ publicKey: emailSettings.publicKey });
+        } catch (err) {
+          console.warn("Initialisation EmailJS:", err);
+        }
+      }
+    }
+
+    function updateEmailConfigUI() {
+      const sInput = document.getElementById('emailjs-service-id');
+      const tInput = document.getElementById('emailjs-template-id');
+      const pInput = document.getElementById('emailjs-public-key');
+      const pill = document.getElementById('emailjs-status-pill');
+
+      if (sInput) sInput.value = emailSettings.serviceId || '';
+      if (tInput) tInput.value = emailSettings.templateId || '';
+      if (pInput) pInput.value = emailSettings.publicKey || '';
+
+      if (pill) {
+        if (isEmailJSConfigured()) {
+          pill.textContent = '✦ EmailJS Actif';
+          pill.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-gold-500/20 border border-gold-400 text-gold-400';
+        } else {
+          pill.textContent = 'Non configuré';
+          pill.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-obsidian-950 border border-bronze-500/60 text-ivory-200';
+        }
+      }
+    }
+
+    async function sendRealEmail(toEmail, toName, subject, refCode, messageText) {
+      if (!isEmailJSConfigured() || !window.emailjs || typeof window.emailjs.send !== 'function') {
+        return { sent: false };
+      }
+      try {
+        await window.emailjs.send(emailSettings.serviceId, emailSettings.templateId, {
+          to_email: toEmail,
+          to_name: toName,
+          subject,
+          otp_code: refCode,
+          message: messageText
+        });
+        return { sent: true };
+      } catch (err) {
+        console.error("Erreur envoi EmailJS:", err);
+        return { sent: false };
+      }
+    }
+
+    window.saveEmailSettings = async function(e) {
+      e.preventDefault();
+      emailSettings = {
+        serviceId: document.getElementById('emailjs-service-id').value.trim(),
+        templateId: document.getElementById('emailjs-template-id').value.trim(),
+        publicKey: document.getElementById('emailjs-public-key').value.trim()
+      };
+      saveLocalCache();
+      initEmailJSSDK();
+      updateEmailConfigUI();
+
+      showToast('Configuration EmailJS enregistrée');
+    };
+
+    window.testRealEmailSend = async function() {
+      const recipient = document.getElementById('emailjs-test-recipient').value.trim() || ADMIN_EMAIL;
+      if (!isEmailJSConfigured()) {
+        showToast('Veuillez d’abord renseigner Service ID, Template ID et Public Key');
+        return;
+      }
+      const res = await sendRealEmail(
+        recipient,
+        'Rayna',
+        'Test de connexion Papillonia by Rayna',
+        'TEST-01',
+        'Ceci est un e-mail de test envoyé depuis votre espace administrateur Papillonia by Rayna.'
+      );
+      if (res.sent) {
+        showToast(`E-mail de test envoyé à ${recipient}`);
+      } else {
+        showToast('Échec de l’envoi : vérifiez vos clés EmailJS');
+      }
+    };
+
+    // -----------------------------------------------------------------------
+    // 5. SYNCHRONISATION FIRESTORE TEMPS RÉEL
+    // -----------------------------------------------------------------------
+    async function refreshProducts() {
+      products = await cloud.loadProducts();
+      renderProducts();
+    }
+
+    async function refreshSession() {
+      currentAdmin = await cloud.verifiedAdmin();
+      updateHeaderUserUI();
+      if (!currentAdmin) {
+        orders = [];
+        closeAdminDashboard();
+        adminView.remove();
+      }
+    }
+
+    async function initRealtimeBackend() {
+      cloud.onSessionChange(async event => {
+        await refreshSession();
+        if (event === 'PASSWORD_RECOVERY' && location.pathname === '/reset-password') await openPasswordReset();
+      });
+      if (location.pathname === '/reset-password') await openPasswordReset();
+      try {
+        await refreshProducts();
+        await refreshSession();
+        if (location.pathname === '/admin' || location.hash === '#admin') openAdminAuthModal();
+      } catch (error) {
+        showToast('La boutique est momentanément indisponible. Réessayez dans quelques instants.');
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 6. CATALOGUE & SÉLECTION DE COULEUR
+    // -----------------------------------------------------------------------
+    function getTotalStock(product) {
+      if (!product.colors || product.colors.length === 0) return 0;
+      return product.colors.reduce((sum, c) => sum + (parseInt(c.stock) || 0), 0);
+    }
+
+    window.selectCardColor = function(productId, colorIdx, event) {
+      if (event) event.stopPropagation();
+      selectedProductColors[String(productId)] = colorIdx;
+      renderProducts();
+    };
+
+    window.renderProducts = function() {
+      const grid = document.getElementById('products-grid');
+      const emptyMsg = document.getElementById('empty-catalog-msg');
+      if (!grid || !emptyMsg) return;
+
+      const filtered = products.filter(p => {
+        const pid = String(p.id);
+        if (showOnlyWishlist && !wishlist.has(pid)) return false;
+        if (currentFilter === 'coups-de-coeur' && !p.featured) return false;
+        if (currentFilter === 'parures' && p.category !== 'parures') return false;
+        if (currentFilter === 'charms' && p.category !== 'charms') return false;
+        if (currentSubcategory && p.subcategory !== currentSubcategory) return false;
+        if (searchQuery.trim() !== '') {
+          const q = searchQuery.toLowerCase();
+          return p.name.toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q);
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyMsg.classList.remove('hidden');
+        return;
+      }
+
+      emptyMsg.classList.add('hidden');
+      grid.innerHTML = filtered.map(product => {
+        const pid = String(product.id);
+        const isWished = wishlist.has(pid);
+        const colors = product.colors && product.colors.length ? product.colors : [{ name: 'Standard', hex: '#D9A66F', stock: 5 }];
+        const activeColorIdx = selectedProductColors[pid] !== undefined && colors[selectedProductColors[pid]] ? selectedProductColors[pid] : 0;
+        const activeColor = colors[activeColorIdx];
+        const displayImage = (activeColor.image && activeColor.image.trim()) ? activeColor.image : product.image;
+        const isOutOfStock = (parseInt(activeColor.stock) || 0) <= 0;
+
+        return `
+          <article class="product-card group flex flex-col items-center text-center bg-obsidian-900/70 p-3.5 rounded-3xl border border-bronze-500/40 hover:border-gold-400/70 transition-all duration-300 shadow-soft">
+            <div class="relative w-full aspect-square rounded-2xl overflow-hidden bg-obsidian-950 border border-bronze-500/30 mb-3.5">
+              <img
+                src="${escapeHtml(displayImage)}"
+                onerror="this.src='/placeholder.svg'"
+                alt="${escapeHtml(product.name)}"
+                onclick="openQuickView('${pid}')"
+                class="product-img w-full h-full object-cover cursor-pointer transition-transform duration-700 ${isOutOfStock ? 'opacity-60' : ''}"
+              />
+
+              ${isOutOfStock ? `
+                <span class="absolute top-3 left-3 bg-obsidian-950/95 text-red-300 text-[11px] font-medium px-3 py-1 rounded-full border border-red-500/50">
+                  Épuisé (${escapeHtml(activeColor.name)})
+                </span>
+              ` : (product.badge ? `
+                <span class="absolute top-3 left-3 bg-obsidian-900/90 backdrop-blur-xs text-gold-400 text-[11px] font-medium px-3 py-1 rounded-full border border-bronze-500/70">
+                  ${escapeHtml(product.badge)}
+                </span>
+              ` : '')}
+
+              <button
+                onclick="toggleWishlist('${pid}', event)"
+                aria-label="Ajouter aux favoris"
+                class="absolute top-3 right-3 w-9 h-9 rounded-full bg-obsidian-900/90 hover:bg-obsidian-800 border border-bronze-500/60 shadow-sm flex items-center justify-center transition transform hover:scale-105"
+              >
+                <svg class="w-4 h-4 transition-colors ${isWished ? 'text-gold-400 fill-gold-400' : 'text-ivory-100 fill-none'}" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                </svg>
+              </button>
+
+              <div class="absolute inset-x-3 bottom-3 flex items-center gap-2 opacity-95 sm:opacity-0 sm:group-hover:opacity-100 translate-y-0 sm:translate-y-2 sm:group-hover:translate-y-0 transition-all duration-300">
+                <button
+                  onclick="addToCart('${pid}')"
+                  ${isOutOfStock ? 'disabled' : ''}
+                  class="flex-1 bg-gold-500 hover:bg-gold-400 disabled:bg-obsidian-800 disabled:text-ivory-200/40 disabled:cursor-not-allowed text-obsidian-950 text-xs font-semibold py-2.5 px-3 rounded-full shadow-md transition"
+                >
+                  ${isOutOfStock ? 'Rupture de stock' : '+ Ajouter au panier'}
+                </button>
+                <button
+                  onclick="openQuickView('${pid}')"
+                  title="Aperçu rapide"
+                  class="w-9 h-9 rounded-full bg-obsidian-900/95 hover:bg-obsidian-800 text-gold-400 border border-bronze-500/70 flex items-center justify-center shadow-md transition"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-center gap-2 mb-2">
+              ${colors.map((c, idx) => `
+                <button
+                  type="button"
+                  onclick="selectCardColor('${pid}', ${idx}, event)"
+                  title="${escapeHtml(c.name)} (${c.stock} en stock)"
+                  style="background-color: ${c.hex};"
+                  class="w-5 h-5 rounded-full border transition-transform ${idx === activeColorIdx ? 'ring-2 ring-gold-400 ring-offset-2 ring-offset-obsidian-900 scale-110 border-ivory-100' : 'border-bronze-500/80 opacity-80 hover:opacity-100'}"
+                ></button>
+              `).join('')}
+            </div>
+            <span class="text-[11px] text-ivory-200/75 mb-1">Couleur : <strong class="text-ivory-100 font-medium">${escapeHtml(activeColor.name)}</strong> <span class="text-gold-400/90">(${activeColor.stock} dispo.)</span></span>
+
+            <h3 onclick="openQuickView('${pid}')" class="font-serif text-lg sm:text-[19px] text-ivory-100 hover:text-gold-400 cursor-pointer transition">
+              ${escapeHtml(product.name)}
+            </h3>
+            <p class="mt-1 pb-1 text-sm font-semibold text-gold-400 tracking-wide">
+              <span class="text-bronze-500 font-normal mr-1">—</span>${product.price} DT
+            </p>
+          </article>
+        `;
+      }).join('');
+    };
+
+    function updateFilterPills(activeKey) {
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        if (btn.dataset.filter === activeKey) {
+          btn.className = 'filter-pill active-pill px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gold-500 text-obsidian-950 shadow-sm transition';
+        } else {
+          btn.className = 'filter-pill px-5 py-2 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 hover:text-gold-400 transition';
+        }
+      });
+    }
+
+    window.filterByCategory = function(category, scroll = true) {
+      currentFilter = category;
+      currentSubcategory = null;
+      showOnlyWishlist = false;
+      updateFilterPills(category);
+
+      const titleMap = {
+        'all': 'Nos coups de cœur & créations',
+        'coups-de-coeur': 'Nos coups de cœur',
+        'parures': 'Parures de lit',
+        'charms': 'Charms en céramique'
+      };
+      document.getElementById('catalog-title').textContent = titleMap[category] || 'Nos coups de cœur';
+      renderProducts();
+
+      if (scroll) {
+        document.getElementById('nos-coups-de-coeur').scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+
+    window.filterBySubcategory = function(sub) {
+      currentSubcategory = sub;
+      showOnlyWishlist = false;
+      if (sub === 'brodee' || sub === 'satin') {
+        currentFilter = 'parures';
+        updateFilterPills('parures');
+        document.getElementById('catalog-title').textContent = sub === 'brodee' ? 'Parures Papillon Brodé' : 'Parures Satin & Rose Poudré';
+      } else {
+        currentFilter = 'charms';
+        updateFilterPills('charms');
+        document.getElementById('catalog-title').textContent = sub === 'papillon' ? 'Charms Papillons Dorés' : 'Charms Fleurs & Cœurs';
+      }
+      renderProducts();
+      document.getElementById('nos-coups-de-coeur').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.resetCatalogFilter = function() {
+      currentFilter = 'all';
+      currentSubcategory = null;
+      searchQuery = '';
+      showOnlyWishlist = false;
+      const searchInput = document.getElementById('search-input');
+      if (searchInput) searchInput.value = '';
+      updateFilterPills('all');
+      document.getElementById('catalog-title').textContent = 'Nos coups de cœur';
+      renderProducts();
+    };
+
+    // -----------------------------------------------------------------------
+    // 7. FAVORIS, RECHERCHE & CARROUSEL
+    // -----------------------------------------------------------------------
+    window.toggleWishlist = function(productId, event) {
+      if (event) event.stopPropagation();
+      const pid = String(productId);
+      const product = products.find(p => String(p.id) === pid);
+      if (!product) return;
+      if (wishlist.has(pid)) {
+        wishlist.delete(pid);
+        showToast(`Retiré des favoris : ${escapeHtml(product.name)}`);
+      } else {
+        wishlist.add(pid);
+        showToast(`Ajouté à vos coups de cœur : ${escapeHtml(product.name)}`);
+      }
+      updateWishlistBadge();
+      renderProducts();
+    };
+
+    function updateWishlistBadge() {
+      const badge = document.getElementById('wishlist-badge');
+      if (!badge) return;
+      if (wishlist.size > 0) {
+        badge.textContent = wishlist.size;
+        badge.classList.remove('hidden');
+        badge.classList.add('flex');
+      } else {
+        badge.classList.add('hidden');
+        badge.classList.remove('flex');
+      }
+    }
+
+    window.toggleWishlistFilter = function() {
+      showOnlyWishlist = !showOnlyWishlist;
+      if (showOnlyWishlist) {
+        document.getElementById('catalog-title').textContent = 'Mes coups de cœur enregistrés';
+        updateFilterPills('');
+      } else {
+        window.resetCatalogFilter();
+      }
+      renderProducts();
+      document.getElementById('nos-coups-de-coeur').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.toggleSearchBar = function() {
+      const container = document.getElementById('search-bar-container');
+      container.classList.toggle('hidden');
+      if (!container.classList.contains('hidden')) {
+        document.getElementById('search-input').focus();
+      }
+    };
+
+    window.handleSearch = function(val) {
+      searchQuery = val;
+      showOnlyWishlist = false;
+      document.getElementById('catalog-title').textContent = val.trim() ? `Résultats pour « ${val} »` : 'Nos coups de cœur';
+      renderProducts();
+      if (val.trim().length === 2) {
+        document.getElementById('nos-coups-de-coeur').scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+
+    window.clearSearch = function() {
+      document.getElementById('search-input').value = '';
+      window.handleSearch('');
+    };
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    window.closeMobileMenu = function() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    };
+
+    function showSlide(index) {
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('.hero-dot');
+      if (slides.length === 0) return;
+      currentSlide = (index + slides.length) % slides.length;
+
+      slides.forEach((slide, i) => {
+        if (i === currentSlide) {
+          slide.classList.remove('opacity-0', 'pointer-events-none');
+          slide.classList.add('opacity-100');
+        } else {
+          slide.classList.add('opacity-0', 'pointer-events-none');
+          slide.classList.remove('opacity-100');
+        }
+      });
+
+      dots.forEach((dot, i) => {
+        if (i === currentSlide) {
+          dot.className = 'hero-dot w-3 h-3 rounded-full bg-gold-400 ring-2 ring-bronze-500 transition-all';
+        } else {
+          dot.className = 'hero-dot w-2.5 h-2.5 rounded-full bg-ivory-100/40 hover:bg-gold-400 transition-all';
+        }
+      });
+    }
+
+    window.nextSlide = function() {
+      showSlide(currentSlide + 1);
+      resetSlideTimer();
+    };
+
+    window.prevSlide = function() {
+      showSlide(currentSlide - 1);
+      resetSlideTimer();
+    };
+
+    window.goToSlide = function(index) {
+      showSlide(index);
+      resetSlideTimer();
+    };
+
+    function resetSlideTimer() {
+      clearInterval(slideInterval);
+      slideInterval = setInterval(() => showSlide(currentSlide + 1), 6500);
+    }
+
+    // -----------------------------------------------------------------------
+    // 8. PANIER EN DT
+    // -----------------------------------------------------------------------
+    window.addToCart = function(productId, qty = 1, explicitColorIdx = null) {
+      const pid = String(productId);
+      const product = products.find(p => String(p.id) === pid);
+      if (!product) return;
+
+      const colors = product.colors && product.colors.length ? product.colors : [{ name: 'Standard', hex: '#D9A66F', stock: 5 }];
+      const colorIdx = explicitColorIdx !== null ? explicitColorIdx : (selectedProductColors[pid] || 0);
+      const chosenColor = colors[colorIdx] || colors[0];
+      const availableStock = parseInt(chosenColor.stock) || 0;
+
+      if (availableStock <= 0) {
+        showToast(`Désolé, la couleur « ${chosenColor.name} » est en rupture de stock.`);
+        return;
+      }
+
+      const cartKey = `${pid}-${chosenColor.name}`;
+      const existing = cart.find(item => item.cartKey === cartKey);
+      const currentQtyInCart = existing ? existing.quantity : 0;
+
+      if (currentQtyInCart + qty > availableStock) {
+        showToast(`Stock limité à ${availableStock} pièce(s) pour « ${chosenColor.name} ».`);
+        return;
+      }
+
+      if (existing) {
+        existing.quantity += qty;
+        existing.maxStock = availableStock;
+      } else {
+        cart.push({
+          cartKey,
+          id: pid,
+          name: product.name,
+          price: product.price,
+          image: (chosenColor.image && chosenColor.image.trim()) ? chosenColor.image : product.image,
+          fallback: product.fallback,
+          colorName: chosenColor.name,
+          colorHex: chosenColor.hex,
+          maxStock: availableStock,
+          quantity: qty
+        });
+      }
+
+      saveLocalCache();
+      updateCartUI();
+      showToast(`« ${escapeHtml(product.name)} » (${chosenColor.name}) ajouté au panier`);
+    };
+
+    window.updateCartQuantity = function(cartKey, delta) {
+      const itemIndex = cart.findIndex(item => item.cartKey === cartKey);
+      if (itemIndex === -1) return;
+
+      const nextQty = cart[itemIndex].quantity + delta;
+      if (nextQty > cart[itemIndex].maxStock) {
+        showToast(`Stock maximum atteint (${cart[itemIndex].maxStock})`);
+        return;
+      }
+      cart[itemIndex].quantity = nextQty;
+      if (cart[itemIndex].quantity <= 0) {
+        cart.splice(itemIndex, 1);
+      }
+      saveLocalCache();
+      updateCartUI();
+    };
+
+    window.removeFromCart = function(cartKey) {
+      cart = cart.filter(item => item.cartKey !== cartKey);
+      saveLocalCache();
+      updateCartUI();
+    };
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      const { shipping, total } = orderTotals(subtotal, cart.length > 0);
+
+      document.getElementById('cart-count-badge').textContent = totalItems;
+      document.getElementById('drawer-cart-count').textContent = totalItems;
+      document.getElementById('free-shipping-text').innerHTML = 'Livraison partout en Tunisie : <strong class="text-gold-400">7 DT</strong>';
+
+      const container = document.getElementById('cart-items-container');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      if (cart.length === 0) {
+        checkoutBtn.disabled = true;
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <div class="w-16 h-16 rounded-full bg-obsidian-950 border border-bronze-500/60 flex items-center justify-center text-gold-400 mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
+              </svg>
+            </div>
+            <p class="font-serif text-xl text-ivory-100 mb-1">Votre panier est vide</p>
+            <p class="text-xs text-ivory-200/75 max-w-xs mb-5">Découvrez nos parures de lit brodées et nos charms en céramique faits main.</p>
+            <button onclick="closeCartDrawer()" class="bg-gold-500 hover:bg-gold-400 text-obsidian-950 text-xs font-semibold px-6 py-2.5 rounded-full transition">Explorer la boutique</button>
+          </div>
+        `;
+      } else {
+        checkoutBtn.disabled = false;
+        container.innerHTML = cart.map(item => `
+          <div class="flex gap-4 bg-obsidian-950 p-3 rounded-2xl border border-bronze-500/50">
+            <img src="${escapeHtml(item.image)}" onerror="this.src='/placeholder.svg'" alt="${escapeHtml(item.name)}" class="w-20 h-20 rounded-xl object-cover shrink-0 border border-bronze-500/30" />
+            <div class="flex-1 flex flex-col justify-between">
+              <div class="flex justify-between items-start gap-2">
+                <div>
+                  <h4 class="font-serif text-base text-ivory-100 leading-snug">${escapeHtml(item.name)}</h4>
+                  <div class="inline-flex items-center gap-1.5 mt-0.5 text-[11px] text-ivory-200/80">
+                    <span class="w-2.5 h-2.5 rounded-full border border-ivory-100/50" style="background-color:${item.colorHex}"></span>
+                    <span>Couleur : ${escapeHtml(item.colorName)}</span>
+                  </div>
+                </div>
+                <button onclick="removeFromCart('${item.cartKey}')" aria-label="Supprimer" class="text-ivory-200/50 hover:text-gold-400 text-xs p-1">✕</button>
+              </div>
+              <p class="text-xs font-semibold text-gold-400 mt-1">${item.price} DT</p>
+              <div class="flex items-center justify-between mt-2">
+                <div class="inline-flex items-center bg-obsidian-900 border border-bronze-500/60 rounded-full">
+                  <button onclick="updateCartQuantity('${item.cartKey}', -1)" class="w-7 h-7 flex items-center justify-center text-ivory-100 hover:text-gold-400 font-medium">−</button>
+                  <span class="px-2.5 text-xs font-semibold text-ivory-100">${item.quantity}</span>
+                  <button onclick="updateCartQuantity('${item.cartKey}', 1)" class="w-7 h-7 flex items-center justify-center text-ivory-100 hover:text-gold-400 font-medium">+</button>
+                </div>
+                <span class="text-xs font-semibold text-ivory-100">${item.price * item.quantity} DT</span>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('cart-subtotal').textContent = `${subtotal} DT`;
+      document.getElementById('cart-shipping').textContent = cart.length === 0 ? '—' : `${shipping} DT`;
+      document.getElementById('cart-total').textContent = `${total} DT`;
+      document.getElementById('checkout-summary-total').textContent = `${total} DT`;
+    }
+
+    window.openCartDrawer = function() {
+      document.getElementById('cart-overlay').classList.remove('hidden');
+      document.getElementById('cart-drawer').classList.remove('translate-x-full');
+    };
+
+    window.closeCartDrawer = function() {
+      document.getElementById('cart-overlay').classList.add('hidden');
+      document.getElementById('cart-drawer').classList.add('translate-x-full');
+    };
+
+    // -----------------------------------------------------------------------
+    // 9. APERÇU RAPIDE PRODUIT
+    // -----------------------------------------------------------------------
+    window.openQuickView = function(productId) {
+      const pid = String(productId);
+      const product = products.find(p => String(p.id) === pid);
+      if (!product) return;
+
+      const colors = product.colors && product.colors.length ? product.colors : [{ name: 'Standard', hex: '#D9A66F', stock: 5 }];
+      const activeIdx = selectedProductColors[pid] !== undefined && colors[selectedProductColors[pid]] ? selectedProductColors[pid] : 0;
+      const activeColor = colors[activeIdx];
+      const displayImage = (activeColor.image && activeColor.image.trim()) ? activeColor.image : product.image;
+      const isOutOfStock = (parseInt(activeColor.stock) || 0) <= 0;
+
+      const modal = document.getElementById('quickview-modal');
+      const content = document.getElementById('quickview-content');
+
+      content.innerHTML = `
+        <div class="aspect-square bg-obsidian-950">
+          <img src="${escapeHtml(displayImage)}" onerror="this.src='/placeholder.svg'" alt="${escapeHtml(product.name)}" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-6 sm:p-8 flex flex-col justify-between bg-obsidian-900">
+          <div>
+            <span class="inline-block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+              ${product.category === 'parures' ? 'Linge de lit raffiné' : 'Céramique artisanale'}
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl text-ivory-100">${escapeHtml(product.name)}</h3>
+            <p class="text-xl font-semibold text-gold-400 mt-2">${product.price} DT</p>
+            <p class="text-sm text-ivory-200/85 mt-3 leading-relaxed">${escapeHtml(product.description)}</p>
+
+            <div class="mt-4 pt-3 border-t border-bronze-500/40">
+              <p class="text-xs text-ivory-200 mb-2">Choisissez votre couleur : <strong class="text-gold-400">${escapeHtml(activeColor.name)}</strong> <span class="text-ivory-200/60">(${activeColor.stock} dispo.)</span></p>
+              <div class="flex flex-wrap gap-2">
+                ${colors.map((c, idx) => `
+                  <button type="button" onclick="selectCardColor('${pid}', ${idx}); openQuickView('${pid}');" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs border transition ${idx === activeIdx ? 'bg-obsidian-950 border-gold-400 text-gold-400 font-semibold' : 'bg-obsidian-950/60 border-bronze-500/50 text-ivory-200 hover:border-gold-400'}">
+                    <span class="w-3.5 h-3.5 rounded-full border border-ivory-100/50" style="background-color:${c.hex}"></span>
+                    <span>${escapeHtml(c.name)}</span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <ul class="mt-4 space-y-1.5 text-xs text-ivory-100/90 border-t border-bronze-500/40 pt-3">
+              ${(product.details || []).map(d => `<li class="flex items-center gap-2"><span class="text-gold-400">✦</span><span>${d}</span></li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="mt-6 flex items-center gap-3">
+            <button ${isOutOfStock ? 'disabled' : ''} onclick="addToCart('${pid}', 1, ${activeIdx}); closeQuickView(); openCartDrawer();" class="flex-1 bg-gold-500 hover:bg-gold-400 disabled:bg-obsidian-800 disabled:text-ivory-200/40 text-obsidian-950 text-sm font-semibold py-3.5 px-5 rounded-full shadow-gold transition">
+              ${isOutOfStock ? 'Couleur en rupture de stock' : `Ajouter au panier — ${product.price} DT`}
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeQuickView = function() {
+      const modal = document.getElementById('quickview-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    // -----------------------------------------------------------------------
+    // 10. COMMANDE DIRECTE & SUIVI CLIENT
+    // -----------------------------------------------------------------------
+    window.openCheckoutModal = function() {
+      closeCartDrawer();
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeCheckoutModal = function() {
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.submitOrder = async function(e) {
+      e.preventDefault();
+      const button = e.target.querySelector('button[type="submit"]');
+      if (button.disabled || cart.length === 0) return;
+      button.disabled = true;
+      button.textContent = 'Enregistrement…';
+      try {
+        const customer = {
+          name: document.getElementById('checkout-name').value.trim(),
+          email: document.getElementById('checkout-email').value.trim(),
+          phone: document.getElementById('checkout-phone').value.trim(),
+          city: document.getElementById('checkout-city').value,
+          address: document.getElementById('checkout-address').value.trim(),
+        };
+        const result = await cloud.placeOrder(customer, cart.map(i => ({ id: String(i.id), color: i.colorName, quantity: i.quantity })));
+        const newOrder = result.order;
+        const orderNum = newOrder.id;
+        orders.unshift(newOrder);
+        clientPlacedOrderIds.unshift(orderNum);
+        receiptTokens[orderNum] = result.token;
+        saveLocalCache();
+        updateClientTrackingVisibility();
+        if (isEmailJSConfigured() && customer.email) {
+          sendRealEmail(customer.email, customer.name, `Confirmation ${orderNum} - Papillonia`, orderNum,
+            `Votre commande est enregistrée. Sous-total : ${newOrder.subtotal} DT. Livraison : 7 DT. Total : ${newOrder.total} DT.`);
+        }
+        closeCheckoutModal();
+        cart = [];
+        saveLocalCache();
+        updateCartUI();
+        await refreshProducts();
+        openInfoModal('Commande confirmée !',
+          `<p>Merci <strong>${escapeHtml(customer.name)}</strong> pour votre commande chez Papillonia by Rayna.</p>
+           <p class="mt-3 font-mono text-lg text-gold-400">${orderNum}</p>
+           <p class="mt-3">Sous-total : ${newOrder.subtotal} DT<br>Livraison : 7 DT<br><strong>Total à régler : ${newOrder.total} DT</strong></p>
+           <button onclick="closeInfoModal(); openTrackingModal('${orderNum}')" class="mt-4 bg-gold-500 text-obsidian-950 px-5 py-2.5 rounded-full">Suivre ma commande</button>`);
+      } catch (error) {
+        showToast(error?.message?.includes('Stock') ? 'Stock insuffisant. Actualisez votre panier.' : 'Commande non enregistrée. Vérifiez vos coordonnées et réessayez.');
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Confirmer ma commande';
+      }
+    };
+
+    // -----------------------------------------------------------------------
+    // 11. CONNEXION ADMIN & VISIBILITÉ DU SUIVI CLIENT
+    // -----------------------------------------------------------------------
+    function updateHeaderUserUI() {
+      document.getElementById('header-account-btn').classList.toggle('hidden', !currentAdmin);
+      document.getElementById('mobile-admin-btn').classList.toggle('hidden', !currentAdmin);
+      document.getElementById('header-user-label').textContent = 'Administration';
+    }
+
+    function updateClientTrackingVisibility() {
+      const desktopBtn = document.getElementById('nav-tracking-btn');
+      const mobileBtn = document.getElementById('mobile-tracking-btn');
+      const hasClientOrders = clientPlacedOrderIds.length > 0;
+      if (desktopBtn) {
+        desktopBtn.classList.toggle('hidden', !hasClientOrders);
+      }
+      if (mobileBtn) {
+        mobileBtn.classList.toggle('hidden', !hasClientOrders);
+      }
+    }
+
+    window.openAdminAuthModal = function() {
+      if (currentAdmin) {
+        openAdminDashboard();
+        return;
+      }
+      document.getElementById('login-error').classList.add('hidden');
+      const modal = document.getElementById('auth-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeAuthModal = function() {
+      const modal = document.getElementById('auth-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.handleAdminLogin = async function(e) {
+      e.preventDefault();
+      const button = e.target.querySelector('button[type="submit"]');
+      const errEl = document.getElementById('login-error');
+      errEl.classList.add('hidden');
+      button.disabled = true;
+      try {
+        currentAdmin = await cloud.loginAdmin(document.getElementById('login-email').value.trim(), document.getElementById('login-password').value);
+        document.getElementById('login-password').value = '';
+        updateHeaderUserUI();
+        closeAuthModal();
+        await openAdminDashboard();
+      } catch (error) {
+        errEl.textContent = error.message;
+        errEl.classList.remove('hidden');
+      } finally { button.disabled = false; }
+    };
+
+    window.showForgotPassword = function() {
+      const form = document.getElementById('forgot-password-form');
+      form.classList.remove('hidden');
+      document.getElementById('recovery-email').value = document.getElementById('login-email').value;
+      document.getElementById('recovery-email').focus();
+    };
+
+    window.handlePasswordResetRequest = async function(e) {
+      e.preventDefault();
+      const button = e.target.querySelector('button[type="submit"]');
+      const message = document.getElementById('recovery-message');
+      button.disabled = true;
+      message.textContent = 'Envoi en cours…';
+      try {
+        await cloud.requestPasswordReset(document.getElementById('recovery-email').value);
+        message.textContent = 'Si cette adresse correspond à un compte, un lien vous sera envoyé. Vérifiez aussi les courriers indésirables.';
+      } catch (error) {
+        message.textContent = error.message || 'Envoi impossible. Réessayez plus tard.';
+      } finally { button.disabled = false; }
+    };
+
+    async function openPasswordReset() {
+      const modal = document.getElementById('password-reset-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const ready = await cloud.recoveryReady();
+      document.getElementById('new-password-form').classList.toggle('hidden', !ready);
+      document.getElementById('reset-message').textContent = ready
+        ? '' : 'Lien invalide ou expiré. Demandez un nouveau lien de réinitialisation.';
+    }
+
+    window.handleNewPassword = async function(e) {
+      e.preventDefault();
+      const password = document.getElementById('new-password');
+      const confirmation = document.getElementById('confirm-new-password');
+      const message = document.getElementById('reset-message');
+      if (password.value !== confirmation.value) {
+        message.textContent = 'Les deux mots de passe doivent être identiques.';
+        return;
+      }
+      const button = e.target.querySelector('button[type="submit"]');
+      button.disabled = true;
+      try {
+        await cloud.resetPassword(password.value);
+        password.value = '';
+        confirmation.value = '';
+        document.getElementById('new-password-form').classList.add('hidden');
+        message.textContent = 'Mot de passe modifié. Vous pouvez maintenant vous connecter.';
+        history.replaceState(null, '', '/admin');
+      } catch (error) {
+        message.textContent = error.message || 'Modification impossible. Réessayez.';
+      } finally { button.disabled = false; }
+    };
+
+    window.returnToAdminLogin = function() {
+      const modal = document.getElementById('password-reset-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      history.replaceState(null, '', '/admin');
+      document.getElementById('login-password').value = '';
+      openAdminAuthModal();
+    };
+
+    window.logoutUser = async function() {
+      await cloud.logoutAdmin();
+      currentAdmin = null;
+      orders = [];
+      updateHeaderUserUI();
+      closeAuthModal();
+      closeAdminDashboard();
+      adminView.remove();
+      history.replaceState(null, '', '/#accueil');
+      showToast('Vous êtes déconnectée');
+    };
+
+    // -----------------------------------------------------------------------
+    // 12. SUIVI DE COMMANDE CLIENT
+    // -----------------------------------------------------------------------
+    window.openTrackingModal = function(prefillQuery = '') {
+      const modal = document.getElementById('tracking-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const input = document.getElementById('tracking-search-input');
+      const defaultOrderId = prefillQuery || clientPlacedOrderIds[0] || '';
+      const list = document.getElementById('my-orders-list');
+      list.innerHTML = clientPlacedOrderIds.length ? `
+        <p class="text-xs text-ivory-200/80 mb-2">Mes commandes sur cet appareil</p>
+        <div class="flex flex-wrap gap-2">${clientPlacedOrderIds.map(id => `
+          <button type="button" data-order-id="${escapeHtml(id)}" class="my-order-btn px-3 py-1.5 rounded-full border border-bronze-500/60 text-xs font-mono text-gold-400 hover:bg-obsidian-800">${escapeHtml(id)}</button>`).join('')}
+        </div>` : '';
+      list.querySelectorAll('.my-order-btn').forEach(btn => btn.addEventListener('click', () => {
+        input.value = btn.dataset.orderId;
+        renderTrackingResult(btn.dataset.orderId);
+      }));
+      if (defaultOrderId) {
+        input.value = defaultOrderId;
+        renderTrackingResult(defaultOrderId);
+      }
+    };
+
+    window.closeTrackingModal = function() {
+      const modal = document.getElementById('tracking-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.searchOrderTracking = function(e) {
+      e.preventDefault();
+      const q = document.getElementById('tracking-search-input').value.trim();
+      renderTrackingResult(q);
+    };
+
+    async function renderTrackingResult(query) {
+      const token = receiptTokens[query];
+      if (token && !currentAdmin) {
+        try {
+          const tracked = await cloud.trackOrder(query, token);
+          orders = tracked ? [tracked] : [];
+        } catch { orders = []; }
+      } else if (!currentAdmin) { orders = []; }
+      const container = document.getElementById('tracking-result-container');
+      const q = query.toLowerCase().replace('#', '');
+      const order = orders.find(o =>
+        o.id.toLowerCase() === q ||
+        false
+      );
+
+      if (!order) {
+        container.innerHTML = `<div class="bg-obsidian-950 border border-bronze-500/50 rounded-2xl p-5 text-center text-xs text-ivory-200">Aucune commande trouvée pour « ${escapeHtml(query)} ». Vérifiez votre numéro (ex: PBY-1042).</div>`;
+        return;
+      }
+
+      const steps = ['En attente', 'Confirmée', 'En préparation', 'En cours de livraison', 'Livrée'];
+      const currentIdx = steps.indexOf(order.status);
+
+      container.innerHTML = `
+        <div class="bg-obsidian-950 border border-bronze-500/60 rounded-2xl p-5 space-y-5 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-bronze-500/40 pb-3">
+            <div>
+              <span class="text-ivory-200/70">Commande</span>
+              <h4 class="font-mono text-base font-bold text-gold-400">${order.id}</h4>
+            </div>
+            <div class="text-right">
+              <span class="text-ivory-200/70">Destination : ${escapeHtml(order.city)}</span>
+              <p class="font-semibold text-ivory-100">${order.total} DT • ${order.date}</p>
+            </div>
+          </div>
+
+          ${order.status === 'Annulée' ? `
+            <div class="p-3 rounded-xl bg-red-950/40 border border-red-500/50 text-red-300 text-center font-medium">Cette commande a été annulée et le stock a été remis à disposition.</div>
+          ` : `
+            <div class="grid grid-cols-5 gap-1.5 text-center">
+              ${steps.map((step, idx) => {
+                const done = idx <= currentIdx;
+                return `
+                  <div class="flex flex-col items-center">
+                    <div class="w-7 h-7 rounded-full flex items-center justify-center font-bold mb-1.5 border ${done ? 'bg-gold-500 text-obsidian-950 border-gold-400' : 'bg-obsidian-900 text-ivory-200/40 border-bronze-500/40'}">
+                      ${done ? '✓' : idx + 1}
+                    </div>
+                    <span class="text-[10px] leading-tight ${done ? 'text-gold-400 font-semibold' : 'text-ivory-200/50'}">${step}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `}
+
+          <div class="border-t border-bronze-500/40 pt-3 space-y-1.5">
+            <p class="text-ivory-200/70 font-medium">Articles commandés :</p>
+            ${order.items.map(item => `
+              <div class="flex justify-between text-ivory-100">
+                <span>${item.quantity}x ${escapeHtml(item.name)} <span class="text-gold-400">(${escapeHtml(item.color)})</span></span>
+                <span>${item.price * item.quantity} DT</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // 13. ESPACE ADMINISTRATEUR
+    // -----------------------------------------------------------------------
+    window.openAdminDashboard = async function() {
+      currentAdmin = await cloud.verifiedAdmin();
+      if (!currentAdmin) { updateHeaderUserUI(); closeAdminDashboard(); return; }
+      document.getElementById('storefront-main').before(adminView);
+      try {
+        products = await cloud.loadProducts();
+        orders = await cloud.loadAdminOrders();
+        document.getElementById('storefront-main').classList.add('hidden');
+        adminView.classList.remove('hidden');
+        resetAdminProductForm();
+        updateEmailConfigUI();
+        renderAdminDashboard();
+        updateHeaderUserUI();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch { showToast('Impossible de charger votre administration. Réessayez.'); }
+    };
+
+    window.closeAdminDashboard = function() {
+      adminView.classList.add('hidden');
+      document.getElementById('storefront-main').classList.remove('hidden');
+      renderProducts();
+    };
+
+    window.switchAdminTab = function(tab) {
+      const tabProd = document.getElementById('admin-tab-products');
+      const tabOrders = document.getElementById('admin-tab-orders');
+      const tabEmail = document.getElementById('admin-tab-email');
+      const btnProd = document.getElementById('admin-tab-btn-products');
+      const btnOrders = document.getElementById('admin-tab-btn-orders');
+      const btnEmail = document.getElementById('admin-tab-btn-email');
+
+      const activeCls = 'px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gold-500 text-obsidian-950 shadow-sm transition';
+      const inactiveCls = 'px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-obsidian-900 text-ivory-100 border border-bronze-500/60 hover:border-gold-400 transition';
+
+      tabProd.classList.add('hidden');
+      tabOrders.classList.add('hidden');
+      tabEmail.classList.add('hidden');
+      btnProd.className = inactiveCls;
+      btnOrders.className = inactiveCls;
+      btnEmail.className = inactiveCls;
+
+      if (tab === 'products') {
+        tabProd.classList.remove('hidden');
+        btnProd.className = activeCls;
+      } else if (tab === 'orders') {
+        tabOrders.classList.remove('hidden');
+        btnOrders.className = activeCls;
+        renderAdminOrders();
+      } else if (tab === 'email') {
+        tabEmail.classList.remove('hidden');
+        btnEmail.className = activeCls;
+        updateEmailConfigUI();
+      }
+    };
+
+    function renderAdminDashboard() {
+      if (!currentAdmin) return;
+      const totalRevenue = orders.filter(o => o.status !== 'Annulée').reduce((s, o) => s + o.total, 0);
+      const lowStockVariants = products.reduce((count, p) => {
+        return count + (p.colors || []).filter(c => (parseInt(c.stock) || 0) <= 3).length;
+      }, 0);
+
+      document.getElementById('admin-orders-badge').textContent = orders.length;
+      document.getElementById('admin-kpis').innerHTML = `
+        <div class="bg-obsidian-900 border border-bronze-500/60 rounded-2xl p-5">
+          <span class="text-xs text-ivory-200/75">Chiffre d'affaires</span>
+          <p class="font-serif text-2xl sm:text-3xl text-gold-400 mt-1">${totalRevenue} DT</p>
+        </div>
+        <div class="bg-obsidian-900 border border-bronze-500/60 rounded-2xl p-5">
+          <span class="text-xs text-ivory-200/75">Commandes totales</span>
+          <p class="font-serif text-2xl sm:text-3xl text-ivory-100 mt-1">${orders.length}</p>
+        </div>
+        <div class="bg-obsidian-900 border border-bronze-500/60 rounded-2xl p-5">
+          <span class="text-xs text-ivory-200/75">Produits publiés</span>
+          <p class="font-serif text-2xl sm:text-3xl text-ivory-100 mt-1">${products.length}</p>
+        </div>
+        <div class="bg-obsidian-900 border border-bronze-500/60 rounded-2xl p-5">
+          <span class="text-xs text-ivory-200/75">Alertes stock faible (≤3)</span>
+          <p class="font-serif text-2xl sm:text-3xl ${lowStockVariants > 0 ? 'text-gold-400' : 'text-ivory-100'} mt-1">${lowStockVariants}</p>
+        </div>
+      `;
+
+      renderAdminInventory();
+      renderAdminOrders();
+    }
+
+    window.handleAdminImageUpload = function(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async function(e) {
+        uploadedProductImageBase64 = await compressImageDataUrl(e.target.result, 900, 0.82);
+        const preview = document.getElementById('admin-prod-preview');
+        const placeholder = document.getElementById('admin-prod-placeholder');
+        preview.src = uploadedProductImageBase64;
+        preview.classList.remove('hidden');
+        placeholder.classList.add('hidden');
+        showToast('Photo HD optimisée et prête à être publiée');
+      };
+      reader.readAsDataURL(file);
+    };
+
+    window.handleAdminUrlPreview = function(url) {
+      if (!url.trim()) return;
+      uploadedProductImageBase64 = url.trim();
+      const preview = document.getElementById('admin-prod-preview');
+      const placeholder = document.getElementById('admin-prod-placeholder');
+      preview.src = uploadedProductImageBase64;
+      preview.classList.remove('hidden');
+      placeholder.classList.add('hidden');
+    };
+
+    window.addAdminColorRow = function(name = '', hex = '#D9A66F', stock = 5, variantImg = '') {
+      const container = document.getElementById('admin-colors-container');
+      const row = document.createElement('div');
+      row.className = 'admin-color-row grid grid-cols-12 gap-2 items-center bg-obsidian-900 p-2.5 rounded-xl border border-bronze-500/40';
+      row.innerHTML = `
+        <div class="col-span-5">
+          <input type="text" required placeholder="Nom couleur (ex: Rose Poudré)" value="${escapeHtml(name)}" class="color-name-input w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-gold-400" />
+        </div>
+        <div class="col-span-2 flex items-center justify-center">
+          <input type="color" value="${hex}" title="Choisir la teinte" class="color-hex-input w-9 h-8 rounded cursor-pointer bg-transparent border-0" />
+        </div>
+        <div class="col-span-3">
+          <input type="number" min="0" required value="${stock}" placeholder="Stock" class="color-stock-input w-full bg-obsidian-950 border border-bronze-500/60 text-ivory-100 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-gold-400" />
+        </div>
+        <div class="col-span-2 flex items-center justify-end gap-1">
+          <label title="Photo spécifique à cette couleur" class="cursor-pointer px-2 py-1 rounded bg-obsidian-950 border border-bronze-500/50 text-[10px] text-gold-400 hover:bg-obsidian-800">
+            📷
+            <input type="file" accept="image/*" class="hidden color-file-input" />
+          </label>
+          <input type="hidden" class="color-img-data" value="${escapeHtml(variantImg)}" />
+          <button type="button" onclick="this.closest('.admin-color-row').remove()" title="Supprimer cette couleur" class="text-ivory-200/60 hover:text-red-400 px-1.5 py-1 text-xs">✕</button>
+        </div>
+      `;
+      const fileInp = row.querySelector('.color-file-input');
+      const hiddenImg = row.querySelector('.color-img-data');
+      fileInp.addEventListener('change', (ev) => {
+        const f = ev.target.files[0];
+        if (!f) return;
+        const r = new FileReader();
+        r.onload = async (loadEv) => {
+          hiddenImg.value = await compressImageDataUrl(loadEv.target.result, 800, 0.78);
+          showToast('Photo associée à cette couleur');
+        };
+        r.readAsDataURL(f);
+      });
+      container.appendChild(row);
+    };
+
+    window.resetAdminProductForm = function() {
+      document.getElementById('admin-form-title').textContent = 'Ajouter un nouveau produit';
+      document.getElementById('admin-cancel-edit-btn').classList.add('hidden');
+      document.getElementById('admin-prod-id').value = '';
+      document.getElementById('admin-prod-name').value = '';
+      document.getElementById('admin-prod-category').value = 'parures';
+      document.getElementById('admin-prod-price').value = '';
+      document.getElementById('admin-prod-badge').value = '';
+      document.getElementById('admin-prod-desc').value = '';
+      document.getElementById('admin-prod-url').value = '';
+      document.getElementById('admin-prod-file').value = '';
+      uploadedProductImageBase64 = '';
+      document.getElementById('admin-prod-preview').classList.add('hidden');
+      document.getElementById('admin-prod-placeholder').classList.remove('hidden');
+
+      const container = document.getElementById('admin-colors-container');
+      container.innerHTML = '';
+      addAdminColorRow('Or Champagne', '#D9A66F', 10);
+      addAdminColorRow('Rose Poudré', '#E4B2B8', 6);
+    };
+
+    window.editAdminProduct = function(productId) {
+      const prod = products.find(p => String(p.id) === String(productId));
+      if (!prod) return;
+
+      document.getElementById('admin-form-title').textContent = `Modifier : ${escapeHtml(prod.name)}`;
+      document.getElementById('admin-cancel-edit-btn').classList.remove('hidden');
+      document.getElementById('admin-prod-id').value = prod.id;
+      document.getElementById('admin-prod-name').value = prod.name;
+      document.getElementById('admin-prod-category').value = prod.category;
+      document.getElementById('admin-prod-price').value = prod.price;
+      document.getElementById('admin-prod-badge').value = prod.badge || '';
+      document.getElementById('admin-prod-desc').value = prod.description;
+      document.getElementById('admin-prod-featured').checked = !!prod.featured;
+
+      uploadedProductImageBase64 = prod.image;
+      const preview = document.getElementById('admin-prod-preview');
+      preview.src = prod.image;
+      preview.classList.remove('hidden');
+      document.getElementById('admin-prod-placeholder').classList.add('hidden');
+
+      const container = document.getElementById('admin-colors-container');
+      container.innerHTML = '';
+      (prod.colors || []).forEach(c => addAdminColorRow(c.name, c.hex, c.stock, c.image || ''));
+
+      document.getElementById('admin-dashboard-view').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.saveAdminProduct = async function(e) {
+      e.preventDefault();
+      const idVal = document.getElementById('admin-prod-id').value;
+      const name = document.getElementById('admin-prod-name').value.trim();
+      const category = document.getElementById('admin-prod-category').value;
+      const price = parseFloat(document.getElementById('admin-prod-price').value);
+      const badge = document.getElementById('admin-prod-badge').value.trim();
+      const description = document.getElementById('admin-prod-desc').value.trim();
+      const featured = document.getElementById('admin-prod-featured').checked;
+
+      const colorRows = document.querySelectorAll('.admin-color-row');
+      const colors = [];
+      colorRows.forEach(row => {
+        const cName = row.querySelector('.color-name-input').value.trim();
+        const cHex = row.querySelector('.color-hex-input').value;
+        const cStock = parseInt(row.querySelector('.color-stock-input').value) || 0;
+        const cImg = row.querySelector('.color-img-data')?.value || '';
+        if (cName) colors.push({ name: cName, hex: cHex, stock: cStock, image: cImg });
+      });
+
+      if (colors.length === 0) {
+        showToast('Veuillez ajouter au moins une couleur avec son stock.');
+        return;
+      }
+
+      const finalImage = uploadedProductImageBase64 || 'https://placehold.co/600x600/17100D/D9A66F?text=' + encodeURIComponent(name);
+
+      if (idVal) {
+        const idx = products.findIndex(p => String(p.id) === String(idVal));
+        if (idx !== -1) {
+          const updated = {
+            ...products[idx],
+            name,
+            category,
+            price,
+            badge,
+            description,
+            featured,
+            image: finalImage,
+            colors
+          };
+          products[idx] = updated;
+          await cloud.saveProduct(updated);
+        }
+        showToast('Produit sauvegardé et synchronisé en temps réel');
+      } else {
+        const newId = crypto.randomUUID();
+        const newProd = {
+          id: newId,
+          createdAt: Date.now(),
+          name,
+          category,
+          subcategory: category === 'parures' ? 'brodee' : 'papillon',
+          price,
+          badge: badge || 'Nouveau',
+          featured,
+          image: finalImage,
+          fallback: finalImage,
+          description,
+          details: ['Création Papillonia by Rayna', 'Contrôle qualité atelier Tunisie'],
+          colors
+        };
+        products.unshift(newProd);
+        await cloud.saveProduct(newProd);
+        showToast('Nouveau produit publié en permanence sur la boutique !');
+      }
+
+      saveLocalCache();
+      resetAdminProductForm();
+      renderAdminDashboard();
+      renderProducts();
+    };
+
+    window.adjustVariantStock = async function(productId, colorIdx, delta) {
+      const prod = products.find(p => String(p.id) === String(productId));
+      if (!prod || !prod.colors[colorIdx]) return;
+      prod.colors[colorIdx].stock = Math.max(0, (parseInt(prod.colors[colorIdx].stock) || 0) + delta);
+      saveLocalCache();
+      await cloud.saveProduct(prod);
+      renderAdminDashboard();
+      renderProducts();
+    };
+
+    window.deleteAdminProduct = async function(productId) {
+      if (!confirm('Supprimer ce produit du catalogue ?')) return;
+      await cloud.deleteProduct(String(productId));
+      await refreshProducts();
+      renderAdminDashboard();
+      showToast('Produit supprimé du catalogue');
+    };
+
+    function renderAdminInventory() {
+      const tbody = document.getElementById('admin-inventory-tbody');
+      tbody.innerHTML = products.map(prod => {
+        const pid = String(prod.id);
+        const totalStock = getTotalStock(prod);
+        return `
+          <tr class="hover:bg-obsidian-950/60 transition">
+            <td class="py-3.5 px-3">
+              <div class="flex items-center gap-3">
+                <img src="${escapeHtml(prod.image)}" onerror="this.src='https://placehold.co/100x100/17100D/D9A66F?text=IMG'" class="w-12 h-12 rounded-xl object-cover border border-bronze-500/40 shrink-0" />
+                <div>
+                  <p class="font-serif text-base text-ivory-100">${escapeHtml(prod.name)}</p>
+                  <span class="text-[11px] text-ivory-200/60">${prod.category === 'parures' ? 'Parure de lit' : 'Charm céramique'}</span>
+                </div>
+              </div>
+            </td>
+            <td class="py-3.5 px-3 font-semibold text-gold-400 whitespace-nowrap">${prod.price} DT</td>
+            <td class="py-3.5 px-3">
+              <div class="flex flex-wrap gap-2">
+                ${(prod.colors || []).map((c, idx) => `
+                  <div class="inline-flex items-center gap-1.5 bg-obsidian-950 border ${c.stock === 0 ? 'border-red-500/50' : (c.stock <= 3 ? 'border-gold-400/60' : 'border-bronze-500/50')} rounded-full px-2.5 py-1 text-xs">
+                    <span class="w-3 h-3 rounded-full border border-ivory-100/40" style="background-color:${c.hex}"></span>
+                    <span class="text-ivory-100">${escapeHtml(c.name)} :</span>
+                    <button onclick="adjustVariantStock('${pid}', ${idx}, -1)" class="w-5 h-5 rounded-full bg-obsidian-900 hover:bg-gold-500 hover:text-obsidian-950 text-ivory-100 flex items-center justify-center font-bold">−</button>
+                    <span class="font-bold ${c.stock === 0 ? 'text-red-400' : 'text-gold-400'} min-w-[16px] text-center">${c.stock}</span>
+                    <button onclick="adjustVariantStock('${pid}', ${idx}, 1)" class="w-5 h-5 rounded-full bg-obsidian-900 hover:bg-gold-500 hover:text-obsidian-950 text-ivory-100 flex items-center justify-center font-bold">+</button>
+                  </div>
+                `).join('')}
+              </div>
+            </td>
+            <td class="py-3.5 px-3 whitespace-nowrap">
+              <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${totalStock === 0 ? 'bg-red-950/60 text-red-300 border border-red-500/40' : 'bg-obsidian-950 text-ivory-100 border border-bronze-500/50'}">
+                ${totalStock} pièce(s)
+              </span>
+            </td>
+            <td class="py-3.5 px-3 text-right whitespace-nowrap space-x-2">
+              <button onclick="editAdminProduct('${pid}')" class="px-3 py-1.5 rounded-full bg-obsidian-950 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-bronze-500/60 text-xs font-medium transition">Modifier</button>
+              <button onclick="deleteAdminProduct('${pid}')" class="px-3 py-1.5 rounded-full bg-obsidian-950 hover:bg-red-900/60 text-ivory-200/70 hover:text-red-300 border border-bronze-500/40 text-xs transition">Supprimer</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    window.updateOrderStatusByAdmin = async function(orderId, newStatus) {
+      await cloud.updateStatus(orderId, newStatus);
+      orders = await cloud.loadAdminOrders();
+      await refreshProducts();
+      renderAdminDashboard();
+      showToast('Statut de livraison enregistré');
+    };
+
+    window.renderAdminOrders = function() {
+      const filterVal = document.getElementById('admin-order-status-filter')?.value || 'all';
+      const listEl = document.getElementById('admin-orders-list');
+      const filtered = filterVal === 'all' ? orders : orders.filter(o => o.status === filterVal);
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<p class="text-xs text-ivory-200/70 text-center py-8">Aucune commande dans cette catégorie.</p>`;
+        return;
+      }
+
+      const statuses = ['En attente', 'Confirmée', 'En préparation', 'En cours de livraison', 'Livrée', 'Annulée'];
+      listEl.innerHTML = filtered.map(order => `
+        <div class="bg-obsidian-950 border border-bronze-500/50 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 text-xs">
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-mono text-sm font-bold text-gold-400">${order.id}</span>
+              <span class="text-ivory-200/60">• ${order.date}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-obsidian-900 border border-bronze-500/50 text-ivory-100 font-medium">${escapeHtml(order.city)}</span>
+            </div>
+            <p class="text-ivory-100 font-medium text-sm">${escapeHtml(order.customerName)} <span class="text-ivory-200/70 font-normal">• Tél : ${escapeHtml(order.phone)} ${order.customerEmail ? `• ${escapeHtml(order.customerEmail)}` : ''}</span></p>
+            <p class="text-ivory-200/75">Adresse : ${escapeHtml(order.address)}</p>
+            <div class="pt-1 flex flex-wrap gap-2">
+              ${order.items.map(i => `
+                <span class="bg-obsidian-900 border border-bronze-500/40 px-2.5 py-1 rounded-lg text-ivory-100">
+                  ${i.quantity}x ${escapeHtml(i.name)} — <strong class="text-gold-400">${escapeHtml(i.color)}</strong>
+                </span>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="flex sm:items-center justify-between lg:justify-end gap-4 border-t lg:border-t-0 border-bronze-500/30 pt-3 lg:pt-0">
+            <div class="text-left lg:text-right">
+              <span class="text-ivory-200/60 block">Total TTC</span>
+              <span class="font-serif text-xl font-semibold text-gold-400">${order.total} DT</span><span class="block text-ivory-200 mt-1">Dont livraison : ${order.shipping ?? 7} DT</span>
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-wider text-ivory-200/60 mb-1">Statut livraison</label>
+              <select onchange="updateOrderStatusByAdmin('${order.id}', this.value)" class="bg-obsidian-900 border border-gold-400/70 text-ivory-100 font-semibold rounded-full px-4 py-2 text-xs focus:outline-none">
+                ${statuses.map(st => `
+                  <option value="${st}" ${order.status === st ? 'selected' : ''}>${st}</option>
+                `).join('')}
+              </select>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    };
+
+    // -----------------------------------------------------------------------
+    // 14. MODALES INFO, NEWSLETTER & TOAST
+    // -----------------------------------------------------------------------
+    window.handleNewsletterSubmit = function(e) {
+      e.preventDefault();
+      const input = document.getElementById('newsletter-email');
+      const feedback = document.getElementById('newsletter-feedback');
+      if (input.value.trim()) {
+        feedback.textContent = `✦ Merci ! L'adresse ${input.value} est bien inscrite à notre lettre privée.`;
+        feedback.classList.remove('hidden');
+        input.value = '';
+      }
+    };
+
+    window.openInfoModal = function(title, customHtml = null) {
+      const infoTexts = {
+        'À propos': `<p><strong>Papillonia by Rayna</strong> célèbre la douceur de vivre à travers du linge de lit délicatement brodé et des charms en céramique émaillés à la main en Tunisie.</p>`,
+        'Livraison': `<p>Nous livrons à domicile partout en Tunisie sous <strong>24h à 48h ouvrées</strong>. Frais de livraison fixes : <strong>7 DT (dinars tunisiens)</strong> par commande.</p>`,
+        'Retours': `<p>Vous disposez de <strong>7 jours</strong> après réception pour échanger tout article neuf dans son emballage d'origine.</p>`,
+        'FAQ': `<p><strong>Comment entretenir ma parure ?</strong> Lavage délicat à 30°C sur l'envers pour préserver l'éclat des broderies dorées.</p>`,
+        'Contact': `<p>Notre service client est à votre écoute 7j/7 sur Instagram <strong>@papillonia.byrayna</strong> ou par téléphone au <strong>+216 55 000 000</strong>.</p>`
+      };
+
+      document.getElementById('info-modal-title').textContent = title;
+      document.getElementById('info-modal-body').innerHTML = customHtml || infoTexts[title] || '';
+      const modal = document.getElementById('info-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeInfoModal = function() {
+      const modal = document.getElementById('info-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    let toastTimeout;
+    window.showToast = function(message) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3200);
+    };
+
+    for (const action of ['saveAdminProduct', 'adjustVariantStock', 'deleteAdminProduct', 'updateOrderStatusByAdmin', 'saveEmailSettings', 'testRealEmailSend', 'editAdminProduct', 'handleAdminImageUpload', 'handleAdminUrlPreview', 'addAdminColorRow', 'switchAdminTab']) {
+      const handler = window[action];
+      window[action] = async (...args) => {
+        args[0]?.preventDefault?.();
+        try {
+          currentAdmin = await cloud.verifiedAdmin();
+          if (!currentAdmin) { closeAdminDashboard(); adminView.remove(); updateHeaderUserUI(); return; }
+          return await handler(...args);
+        } catch (error) {
+          showToast('Modification non enregistrée. Vérifiez les informations et réessayez.');
+          await refreshProducts();
+          if (currentAdmin) renderAdminDashboard();
+        }
+      };
+    }
+
+    // Initialisation complète
+    updateHeaderUserUI();
+    updateClientTrackingVisibility();
+    renderProducts();
+    updateWishlistBadge();
+    updateCartUI();
+    updateEmailConfigUI();
+    resetSlideTimer();
+    initEmailJSSDK();
+    initRealtimeBackend();
+  </script>
+</body>
+</html>

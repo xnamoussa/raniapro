@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795973050560,
+      "tag": "0000_add_stock_quantity",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796041177047,
+      "tag": "0001_secure_papillonia_storefront",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796083539986,
+      "tag": "0002_fix_papillonia_checkout_stock_variable",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796429494747,
+      "tag": "0003_restrict_direct_order_inserts",
+      "breakpoints": true
+    }
+  ]
+}
